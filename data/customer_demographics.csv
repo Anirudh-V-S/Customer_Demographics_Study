@@ -1,0 +1,1216 @@
+Customer_ID,Name,Age,Gender,Income,Occupation,Education,Marital_Status,City,State,Country,Spending_Score,Registration_Date
+CUST-0001,Kenneth Brown,54,Male,107300.0,Professor,PhD,Married,Dallas,Texas,United States,89.0,2024-05-16
+CUST-0002,Joseph Jones,59,Male,119400.0,Research Analyst,Master's,Single,Houston,Texas,United States,78.0,2023-06-28
+CUST-0003,Donna Wilson,28,Female,34500.0,Technician,Associate Degree,Single,New York,New York,United States,71.0,2023-07-11
+CUST-0004,Richard Davis,22,Male,26200.0,Nurse Aide,Associate Degree,Single,Nashville,Tennessee,United States,82.0,2023-02-24
+CUST-0005,Paul Miller,42,Male,76500.0,Research Analyst,Master's,Married,Miami,Florida,United States,30.0,2025-05-09
+CUST-0006,Jessica Anderson,27,Female,30600.0,Nurse Aide,Associate Degree,Married,Dallas,Texas,United States,73.0,2023-01-14
+CUST-0007,Edward Sanchez,47,Male,82800.0,Marketing Manager,Bachelor's,Married,Indianapolis,Indiana,United States,33.0,2024-11-27
+CUST-0008,Sarah Jones,42,Female,45200.0,Administrative Assistant,Associate Degree,Single,Austin,Texas,United States,54.0,2023-07-29
+CUST-0009,Robert Gonzalez,22,Male,37600.0,Software Engineer,Bachelor's,Single,Jacksonville,Florida,United States,67.0,2024-12-05
+CUST-0010,Joshua Rodriguez,41,Male,99600.0,Sales Manager,Bachelor's,Single,Los Angeles,California,United States,46.0,2025-07-29
+CUST-0011,Emily Brown,45,Female,42500.0,Graphic Designer,Associate Degree,Married,Chicago,Illinois,United States,65.0,2024-08-23
+CUST-0012,Timothy Lee,33,Male,23500.0,Freelancer,High School,Single,Jacksonville,Florida,United States,74.0,2024-01-29
+CUST-0013,Brian Williams,47,Male,80500.0,Software Engineer,Bachelor's,Divorced,San Diego,California,United States,72.0,2024-08-15
+CUST-0014,Robert Ramirez,42,Male,78700.0,Marketing Manager,Bachelor's,Married,Houston,Texas,United States,75.0,2025-02-17
+CUST-0015,Sarah Anderson,39,Female,75600.0,HR Specialist,Bachelor's,Single,Jacksonville,Florida,United States,47.0,2023-11-30
+CUST-0016,Nancy Lopez,50,Female,42800.0,Administrative Assistant,Associate Degree,Married,Dallas,Texas,United States,44.0,2023-05-27
+CUST-0017,Joshua Lee,44,Male,45800.0,Administrative Assistant,Associate Degree,Divorced,Miami,Florida,United States,56.0,2024-05-16
+CUST-0018,Barbara Anderson,29,Female,50200.0,Financial Analyst,Bachelor's,Single,Dallas,Texas,United States,65.0,2024-03-25
+CUST-0019,Amanda Hernandez,42,Female,86800.0,Senior Engineer,Master's,Married,San Diego,California,United States,48.0,2023-03-07
+CUST-0020,Ronald Hernandez,36,Male,78200.0,Financial Analyst,Bachelor's,Married,Dallas,Texas,United States,58.0,2023-05-16
+CUST-0021,Richard Robinson,28,Male,61200.0,Executive Director,PhD,Single,Austin,Texas,United States,69.0,2024-03-11
+CUST-0022,Carol Thomas,35,Female,67600.0,Financial Analyst,Bachelor's,Single,Seattle,Washington,United States,56.0,2023-10-20
+CUST-0023,Steven Jones,46,Non-binary,63800.0,Administrative Assistant,Associate Degree,Married,Miami,Florida,United States,63.0,2024-06-22
+CUST-0024,George Jackson,45,Male,96700.0,Financial Analyst,Bachelor's,Single,Atlanta,Georgia,United States,84.0,2025-03-28
+CUST-0025,Daniel Davis,35,Male,34100.0,Administrative Assistant,Associate Degree,Married,Boston,Massachusetts,United States,52.0,2025-10-07
+CUST-0026,Jennifer Harris,22,Female,26500.0,Technician,Associate Degree,Single,Houston,Texas,United States,85.0,2023-11-10
+CUST-0027,Carol Garcia,22,Female,24500.0,Customer Service,High School,Married,Indianapolis,Indiana,United States,73.0,2023-05-11
+CUST-0028,Matthew Gonzalez,40,Male,65400.0,Teacher,Bachelor's,Married,Seattle,Washington,United States,71.0,2025-12-19
+CUST-0029,Thomas Moore,44,Male,96300.0,Senior Engineer,Master's,Married,Houston,Texas,United States,63.0,2024-06-30
+CUST-0030,Deborah Lee,44,Female,80300.0,Product Manager,Master's,Married,Houston,Texas,United States,57.0,2024-08-24
+CUST-0031,Anthony Garcia,45,Male,85600.0,Management Consultant,Master's,Single,New York,New York,United States,41.0,2024-06-23
+CUST-0032,Kimberly Harris,23,Female,34800.0,Marketing Manager,Bachelor's,Single,Boston,Massachusetts,United States,87.0,2023-08-06
+CUST-0033,Jason Lee,49,Male,85000.0,Accountant,Bachelor's,Married,Boston,Massachusetts,United States,58.0,2024-02-12
+CUST-0034,William Lopez,27,Male,43000.0,Sales Manager,Bachelor's,Divorced,Philadelphia,Pennsylvania,United States,57.0,2025-12-22
+CUST-0035,Cynthia Smith,38,Female,73400.0,Teacher,Bachelor's,Married,Austin,Texas,United States,73.0,2025-09-27
+CUST-0036,James Brown,25,Male,51600.0,Accountant,Bachelor's,Divorced,San Jose,California,United States,77.0,2024-05-05
+CUST-0037,Patricia Davis,43,Female,96000.0,Teacher,Bachelor's,Divorced,Chicago,Illinois,United States,50.0,2023-06-25
+CUST-0038,George Thomas,32,Male,62900.0,Sales Manager,Bachelor's,Single,Chicago,Illinois,United States,64.0,2025-12-26
+CUST-0039,Deborah Jones,27,Female,58600.0,Marketing Manager,Bachelor's,Married,Denver,Colorado,United States,72.0,2023-12-05
+CUST-0040,Thomas Taylor,42,Male,88100.0,Sales Manager,Bachelor's,Married,Nashville,Tennessee,United States,60.0,2025-05-16
+CUST-0041,Richard Robinson,39,Male,64400.0,Nurse Aide,Associate Degree,Married,San Antonio,Texas,United States,59.0,2024-09-30
+CUST-0042,Betty Perez,44,Female,94200.0,HR Specialist,Bachelor's,Married,Jacksonville,Florida,United States,69.0,2025-06-16
+CUST-0043,Laura Taylor,28,Female,36100.0,Financial Analyst,Bachelor's,Married,Houston,Texas,United States,74.0,2024-05-22
+CUST-0044,Joseph Williams,46,Male,,,Bachelor's,,New York,New York,United States,,2024-04-16
+CUST-0045,Donna Davis,38,Female,61700.0,Software Engineer,Bachelor's,Married,Chicago,Illinois,United States,35.0,2023-05-01
+CUST-0046,Jessica Williams,30,Female,29400.0,Retail Associate,High School,Married,Austin,Texas,United States,50.0,2023-05-26
+CUST-0047,Kimberly Davis,28,Female,72300.0,Senior Researcher,PhD,Married,Denver,Colorado,United States,72.0,2024-03-14
+CUST-0048,Paul Jones,35,Male,27300.0,Customer Service,High School,Married,Atlanta,Georgia,United States,72.0,2025-08-26
+CUST-0049,Joseph Sanchez,53,Male,48300.0,Graphic Designer,Associate Degree,Married,Indianapolis,Indiana,United States,58.0,2024-01-25
+CUST-0050,Linda Brown,63,Female,54300.0,HR Specialist,Bachelor's,Married,Indianapolis,Indiana,United States,55.0,2024-12-26
+CUST-0051,Anthony Wilson,46,Male,82200.0,Management Consultant,Master's,Married,Los Angeles,California,United States,63.0,2023-07-21
+CUST-0052,Patricia Gonzalez,34,Female,70200.0,HR Specialist,Bachelor's,Single,Austin,Texas,United States,33.0,2023-08-12
+CUST-0053,Jessica Miller,44,Female,47800.0,Food Service worker,High School,Married,Miami,Florida,United States,30.0,2025-07-07
+CUST-0054,Elizabeth Wilson,36,Female,50900.0,Administrative Assistant,Associate Degree,Single,Dallas,Texas,United States,42.0,2025-08-05
+CUST-0055,Jessica Ramirez,57,Female,77200.0,Software Engineer,Bachelor's,Married,Seattle,Washington,United States,33.0,2023-07-20
+CUST-0056,Patricia Lee,41,Female,69800.0,Teacher,Bachelor's,Single,New York,New York,United States,42.0,2023-07-11
+CUST-0057,Cynthia Harris,24,Female,22400.0,Food Service worker,High School,Single,Philadelphia,Pennsylvania,United States,90.0,2025-04-12
+CUST-0058,Ashley Thomas,50,Female,87000.0,Data Scientist,Master's,Married,San Francisco,California,United States,61.0,2023-05-01
+CUST-0059,Barbara Gonzalez,41,Female,117900.0,Senior Engineer,Master's,Married,San Francisco,California,United States,68.0,2024-06-27
+CUST-0060,Ryan Sanchez,39,Male,112700.0,Management Consultant,Master's,Married,San Jose,California,United States,83.0,2025-05-16
+CUST-0061,Brian White,56,Male,122900.0,School Principal,Master's,Married,Denver,Colorado,United States,67.0,2023-11-14
+CUST-0062,Richard Martinez,33,Male,32600.0,Food Service worker,High School,Divorced,Los Angeles,California,United States,58.0,2023-05-05
+CUST-0063,Melissa Hernandez,25,Female,46900.0,Software Engineer,Bachelor's,Married,Los Angeles,California,United States,51.0,2025-09-03
+CUST-0064,Kimberly Robinson,41,Female,104700.0,School Principal,Master's,Single,Philadelphia,Pennsylvania,United States,53.0,2023-04-27
+CUST-0065,Steven Williams,32,Male,91600.0,Data Scientist,Master's,Single,Chicago,Illinois,United States,47.0,2023-05-20
+CUST-0066,Amanda Ramirez,32,Female,35500.0,Food Service worker,High School,Single,San Francisco,California,United States,52.0,2023-09-03
+CUST-0067,Laura Jackson,18,Female,25300.0,Food Service worker,High School,Single,Atlanta,Georgia,United States,56.0,2023-03-23
+CUST-0068,Karen Williams,34,Non-binary,89000.0,Management Consultant,Master's,Married,Atlanta,Georgia,United States,48.0,2025-12-06
+CUST-0069,Christopher Robinson,41,Male,100000.0,Product Manager,Master's,Single,San Antonio,Texas,United States,36.0,2024-10-05
+CUST-0070,Joseph Rodriguez,33,Male,32700.0,Construction Worker,High School,Married,Phoenix,Arizona,United States,47.0,2024-09-06
+CUST-0071,Margaret Hernandez,46,Female,103200.0,Sales Manager,Bachelor's,Married,Chicago,Illinois,United States,60.0,2023-01-20
+CUST-0072,Mark Martin,50,Male,142300.0,Executive Director,PhD,Single,Houston,Texas,United States,67.0,2023-05-31
+CUST-0073,Emily Miller,55,Female,83600.0,Teacher,Bachelor's,Married,Dallas,Texas,United States,66.0,2023-09-29
+CUST-0074,Cynthia Lopez,66,Female,59500.0,Senior Engineer,Master's,Married,San Diego,California,United States,27.0,2025-01-26
+CUST-0075,Charles Garcia,28,Male,62800.0,Financial Analyst,Bachelor's,Divorced,Miami,Florida,United States,72.0,2024-09-11
+CUST-0076,Michelle Sanchez,49,Female,66000.0,HR Specialist,Bachelor's,Married,Boston,Massachusetts,United States,43.0,2023-01-17
+CUST-0077,Amanda Clark,27,Female,72400.0,School Principal,Master's,Divorced,San Jose,California,United States,97.0,2023-08-01
+CUST-0078,Jeffrey Jones,41,Male,30700.0,Driver,High School,Widowed,Houston,Texas,United States,52.0,2023-08-08
+CUST-0079,Melissa Moore,36,Female,61000.0,Marketing Manager,Bachelor's,Married,Dallas,Texas,United States,70.0,2024-07-31
+CUST-0080,Joshua Miller,42,Male,129500.0,Research Analyst,Master's,Married,Austin,Texas,United States,67.0,2024-02-21
+CUST-0081,Amanda Lee,22,Female,30100.0,Sales Representative,Associate Degree,Married,Boston,Massachusetts,United States,75.0,2025-09-27
+CUST-0082,Thomas Lewis,22,Male,45000.0,Sales Manager,Bachelor's,Single,Los Angeles,California,United States,89.0,2023-07-09
+CUST-0083,Carol Wilson,54,Female,106800.0,Product Manager,Master's,Married,Los Angeles,California,United States,68.0,2023-01-08
+CUST-0084,Lisa Harris,45,Female,67900.0,Marketing Manager,Bachelor's,Married,Dallas,Texas,United States,72.0,2023-11-27
+CUST-0085,George Anderson,40,Male,36400.0,Freelancer,High School,Married,Indianapolis,Indiana,United States,33.0,2023-01-20
+CUST-0086,Linda Williams,56,Female,82000.0,HR Specialist,Bachelor's,Married,Phoenix,Arizona,United States,53.0,2023-03-15
+CUST-0087,Rebecca Lopez,24,Female,68200.0,School Principal,Master's,Single,Miami,Florida,United States,69.0,2023-10-31
+CUST-0088,Sandra Jones,22,Female,32300.0,Software Engineer,Bachelor's,Single,San Jose,California,United States,88.0,2025-01-16
+CUST-0089,Jeffrey Robinson,38,Male,46500.0,Technician,Associate Degree,Single,Jacksonville,Florida,United States,37.0,2024-03-06
+CUST-0090,Amanda Davis,26,Female,31200.0,HR Specialist,Bachelor's,Single,Houston,Texas,United States,85.0,2024-12-25
+CUST-0091,Edward Moore,32,Male,38900.0,Graphic Designer,Associate Degree,Single,Nashville,Tennessee,United States,44.0,2023-11-13
+CUST-0092,Cynthia Robinson,29,Female,64900.0,Marketing Manager,Bachelor's,Married,Philadelphia,Pennsylvania,United States,73.0,2023-12-29
+CUST-0093,Jeffrey Wilson,40,Male,44300.0,Technician,Associate Degree,Married,Philadelphia,Pennsylvania,United States,63.0,2024-11-11
+CUST-0094,Ronald Robinson,22,Male,46700.0,Financial Analyst,Bachelor's,Single,San Diego,California,United States,90.0,2024-06-30
+CUST-0095,David Sanchez,40,Male,54000.0,Technician,Associate Degree,Married,San Francisco,California,United States,56.0,2023-03-21
+CUST-0096,Jason Thomas,22,Male,38100.0,Marketing Manager,Bachelor's,Single,San Antonio,Texas,United States,81.0,2025-07-31
+CUST-0097,Daniel Martinez,30,Male,67700.0,Sales Manager,Bachelor's,Single,San Diego,California,United States,35.0,2024-04-01
+CUST-0098,Mary Perez,37,Female,73500.0,Marketing Manager,Bachelor's,Single,San Francisco,California,United States,74.0,2024-11-03
+CUST-0099,Sarah Ramirez,25,Female,37700.0,Software Engineer,Bachelor's,Single,Dallas,Texas,United States,75.0,2024-12-20
+CUST-0100,Carol Taylor,22,Female,32800.0,Financial Analyst,Bachelor's,Single,Miami,Florida,United States,86.0,2024-11-09
+CUST-0101,James Brown,27,Male,38900.0,Sales Representative,Associate Degree,Single,Philadelphia,Pennsylvania,United States,65.0,2024-06-27
+CUST-0102,John Brown,41,Male,73300.0,Teacher,Bachelor's,Single,Indianapolis,Indiana,United States,51.0,2024-12-08
+CUST-0103,Melissa Sanchez,35,Female,97600.0,Product Manager,Master's,Single,Indianapolis,Indiana,United States,63.0,2025-11-13
+CUST-0104,Linda Gonzalez,22,Female,33600.0,Teacher,Bachelor's,Single,San Antonio,Texas,United States,86.0,2024-06-05
+CUST-0105,John Thompson,22,Male,43500.0,Financial Analyst,Bachelor's,Single,New York,New York,United States,70.0,2025-11-30
+CUST-0106,Ryan Sanchez,37,Male,53600.0,Teacher,Bachelor's,Married,San Antonio,Texas,United States,33.0,2025-01-15
+CUST-0107,Anthony Williams,40,Male,41700.0,Customer Service,High School,Married,Austin,Texas,United States,43.0,2024-10-04
+CUST-0108,Amanda Ramirez,22,Female,51000.0,Software Engineer,Bachelor's,Single,San Jose,California,United States,58.0,2025-11-04
+CUST-0109,Karen Perez,51,Female,112300.0,Medical Specialist,PhD,Divorced,Austin,Texas,United States,57.0,2025-04-04
+CUST-0110,Brian Martinez,52,Male,94200.0,Teacher,Bachelor's,Single,Phoenix,Arizona,United States,55.0,2024-01-28
+CUST-0111,Anthony Perez,38,Male,51700.0,Graphic Designer,Associate Degree,Married,Philadelphia,Pennsylvania,United States,45.0,2024-09-08
+CUST-0112,Matthew Moore,55,Male,94700.0,Senior Engineer,Master's,Married,San Jose,California,United States,45.0,2024-08-10
+CUST-0113,Richard Wilson,38,Male,90500.0,Sales Manager,Bachelor's,Single,Atlanta,Georgia,United States,77.0,2024-10-21
+CUST-0114,Mark Anderson,40,Male,,,Bachelor's,,San Antonio,Texas,United States,,2025-11-12
+CUST-0115,Ashley Sanchez,42,Female,80500.0,Sales Manager,Bachelor's,Married,Philadelphia,Pennsylvania,United States,45.0,2023-06-23
+CUST-0116,Karen Taylor,36,Female,104500.0,Research Analyst,Master's,Single,Nashville,Tennessee,United States,54.0,2024-11-17
+CUST-0117,Robert Clark,43,Male,94500.0,Sales Manager,Bachelor's,Married,San Diego,California,United States,57.0,2024-09-27
+CUST-0118,Joseph Sanchez,39,Male,78700.0,Data Scientist,Master's,Married,Phoenix,Arizona,United States,37.0,2023-02-20
+CUST-0119,John Davis,48,Male,83900.0,Financial Analyst,Bachelor's,Married,Nashville,Tennessee,United States,72.0,2023-05-30
+CUST-0120,Mark Wilson,22,Male,51400.0,HR Specialist,Bachelor's,Single,Atlanta,Georgia,United States,92.0,2024-02-03
+CUST-0121,Brian Thompson,67,Male,63500.0,Financial Analyst,Bachelor's,Single,Denver,Colorado,United States,41.0,2025-03-29
+CUST-0122,Jessica Jones,43,Female,64000.0,HR Specialist,Bachelor's,Married,New York,New York,United States,55.0,2023-08-07
+CUST-0123,Deborah Wilson,57,Female,93600.0,Marketing Manager,Bachelor's,Divorced,Philadelphia,Pennsylvania,United States,44.0,2025-11-26
+CUST-0124,Mark Johnson,30,Male,,,High School,,San Diego,California,United States,,2023-09-06
+CUST-0125,Mark Jones,25,Male,50800.0,Sales Manager,Bachelor's,Married,Seattle,Washington,United States,45.0,2025-12-23
+CUST-0126,Paul Martin,33,Male,61700.0,Accountant,Bachelor's,Single,Seattle,Washington,United States,77.0,2025-10-30
+CUST-0127,Anthony Clark,20,Male,26100.0,Nurse Aide,Associate Degree,Married,Seattle,Washington,United States,77.0,2023-11-22
+CUST-0128,Melissa Ramirez,34,Female,84500.0,Financial Analyst,Bachelor's,Single,Seattle,Washington,United States,35.0,2024-06-14
+CUST-0129,Deborah Davis,38,Female,,,Bachelor's,,Dallas,Texas,United States,,2025-12-03
+CUST-0130,Donald Lee,33,Male,33000.0,Administrative Assistant,Associate Degree,Married,Dallas,Texas,United States,51.0,2025-06-19
+CUST-0131,Jennifer Thompson,22,Female,42300.0,Accountant,Bachelor's,Single,San Diego,California,United States,86.0,2024-07-10
+CUST-0132,Christopher Hernandez,20,Male,26900.0,Nurse Aide,Associate Degree,Single,Chicago,Illinois,United States,66.0,2023-10-11
+CUST-0133,William Davis,44,Male,46900.0,Graphic Designer,Associate Degree,Single,Phoenix,Arizona,United States,71.0,2024-03-14
+CUST-0134,Robert Wilson,31,Male,49500.0,Financial Analyst,Bachelor's,Married,Austin,Texas,United States,59.0,2025-08-12
+CUST-0135,Anthony Johnson,41,Male,50800.0,Administrative Assistant,Associate Degree,Divorced,Indianapolis,Indiana,United States,58.0,2025-03-08
+CUST-0136,Laura Harris,40,Female,40500.0,Nurse Aide,Associate Degree,Single,New York,New York,United States,47.0,2025-02-18
+CUST-0137,Donald Smith,33,Male,38300.0,Driver,High School,Married,San Jose,California,United States,41.0,2025-03-09
+CUST-0138,Sharon Lewis,29,Female,45400.0,Sales Manager,Bachelor's,Married,Indianapolis,Indiana,United States,48.0,2024-03-27
+CUST-0139,Ashley Davis,22,Female,51400.0,Accountant,Bachelor's,Single,Indianapolis,Indiana,United States,95.0,2025-09-21
+CUST-0140,Mary Gonzalez,29,Female,30200.0,Driver,High School,Married,San Francisco,California,United States,94.0,2023-12-05
+CUST-0141,Timothy Anderson,33,Male,26900.0,Food Service worker,High School,Married,Nashville,Tennessee,United States,34.0,2025-12-29
+CUST-0142,James Robinson,42,Male,89800.0,Management Consultant,Master's,Married,Atlanta,Georgia,United States,57.0,2023-02-25
+CUST-0143,Robert Lee,44,Male,108600.0,Management Consultant,Master's,Married,Phoenix,Arizona,United States,52.0,2025-08-03
+CUST-0144,Barbara Johnson,44,Female,115300.0,Product Manager,Master's,Married,San Francisco,California,United States,81.0,2024-11-01
+CUST-0145,Richard Anderson,24,Male,39700.0,Product Manager,Master's,Single,Austin,Texas,United States,58.0,2025-02-15
+CUST-0146,Thomas Harris,40,Male,71800.0,Sales Manager,Bachelor's,Married,Indianapolis,Indiana,United States,40.0,2024-05-31
+CUST-0147,Timothy Williams,26,Male,41700.0,Financial Analyst,Bachelor's,Married,New York,New York,United States,85.0,2023-04-17
+CUST-0148,Nancy Davis,32,Female,,,Master's,,Chicago,Illinois,United States,,2023-03-24
+CUST-0149,Deborah Smith,55,Female,44300.0,Food Service worker,High School,Married,San Antonio,Texas,United States,50.0,2023-02-11
+CUST-0150,Joshua Jones,29,Male,24800.0,Food Service worker,High School,Married,Phoenix,Arizona,United States,100.0,2025-08-27
+CUST-0151,Kevin Brown,48,Male,112600.0,School Principal,Master's,Married,San Antonio,Texas,United States,81.0,2025-08-10
+CUST-0152,Brian Rodriguez,29,Male,26400.0,Driver,High School,Single,Philadelphia,Pennsylvania,United States,87.0,2023-08-23
+CUST-0153,Deborah Clark,44,Female,96700.0,Marketing Manager,Bachelor's,Married,San Jose,California,United States,68.0,2023-08-10
+CUST-0154,Andrew Smith,43,Male,83000.0,Accountant,Bachelor's,Married,Atlanta,Georgia,United States,55.0,2025-02-07
+CUST-0155,Betty Thompson,19,Female,25600.0,Food Service worker,High School,Married,Chicago,Illinois,United States,93.0,2024-05-12
+CUST-0156,Linda Thompson,38,Female,,,Bachelor's,,San Jose,California,United States,,2023-09-05
+CUST-0157,Ronald Jackson,32,Male,67800.0,Sales Manager,Bachelor's,Single,Los Angeles,California,United States,47.0,2024-12-12
+CUST-0158,Paul Wilson,35,Male,79400.0,HR Specialist,Bachelor's,Married,Jacksonville,Florida,United States,45.0,2023-05-22
+CUST-0159,Steven Lee,41,Male,56700.0,Accountant,Bachelor's,Married,New York,New York,United States,65.0,2025-05-10
+CUST-0160,Rebecca Thomas,30,Female,31900.0,Retail Associate,High School,Divorced,Indianapolis,Indiana,United States,75.0,2025-01-11
+CUST-0161,Lisa Lewis,31,Non-binary,62500.0,Sales Manager,Bachelor's,Married,Seattle,Washington,United States,73.0,2023-11-10
+CUST-0162,Sandra Garcia,43,Female,153500.0,Executive Director,PhD,Married,Dallas,Texas,United States,88.0,2025-09-17
+CUST-0163,Mark Wilson,18,Male,17100.0,Customer Service,High School,Single,Atlanta,Georgia,United States,64.0,2024-07-03
+CUST-0164,Christopher Ramirez,29,Male,28400.0,Food Service worker,High School,Single,Chicago,Illinois,United States,81.0,2024-07-25
+CUST-0165,Jeffrey Anderson,52,Male,103400.0,Data Scientist,Master's,Divorced,Seattle,Washington,United States,63.0,2025-02-15
+CUST-0166,Lisa Smith,35,Female,47500.0,Graphic Designer,Associate Degree,Married,Austin,Texas,United States,59.0,2024-01-08
+CUST-0167,Donald Miller,27,Male,29000.0,Sales Representative,Associate Degree,Married,Dallas,Texas,United States,69.0,2024-11-28
+CUST-0168,Thomas Lewis,62,Male,89400.0,Executive Director,PhD,Divorced,Dallas,Texas,United States,31.0,2023-01-21
+CUST-0169,Kimberly Miller,36,Female,50800.0,Technician,Associate Degree,Married,San Diego,California,United States,29.0,2025-04-12
+CUST-0170,Donald Moore,35,Male,112200.0,Data Scientist,Master's,Married,Denver,Colorado,United States,61.0,2025-10-02
+CUST-0171,Margaret Sanchez,49,Female,101400.0,Senior Engineer,Master's,Single,Chicago,Illinois,United States,97.0,2024-08-25
+CUST-0172,Joseph Gonzalez,33,Male,36900.0,Administrative Assistant,Associate Degree,Single,San Jose,California,United States,86.0,2025-01-25
+CUST-0173,Ashley Moore,29,Female,27100.0,Freelancer,High School,Married,Jacksonville,Florida,United States,95.0,2025-05-21
+CUST-0174,Melissa Moore,46,Female,99200.0,Accountant,Bachelor's,Married,Jacksonville,Florida,United States,79.0,2025-07-18
+CUST-0175,Sarah Martinez,47,Female,,,Bachelor's,,San Diego,California,United States,,2023-09-05
+CUST-0176,Melissa Miller,40,Female,114200.0,Product Manager,Master's,Married,Houston,Texas,United States,69.0,2024-01-15
+CUST-0177,Richard Miller,42,Male,90700.0,Research Analyst,Master's,Single,Denver,Colorado,United States,71.0,2024-07-20
+CUST-0178,Melissa Jackson,34,Female,114000.0,Executive Director,PhD,Married,Nashville,Tennessee,United States,78.0,2024-08-02
+CUST-0179,Linda Clark,32,Female,27300.0,Food Service worker,High School,Divorced,San Jose,California,United States,83.0,2024-04-10
+CUST-0180,Nancy Garcia,37,Female,105300.0,Product Manager,Master's,Single,New York,New York,United States,69.0,2025-12-29
+CUST-0181,William Rodriguez,52,Male,97700.0,Software Engineer,Bachelor's,Single,Los Angeles,California,United States,29.0,2024-08-21
+CUST-0182,Margaret Jones,42,Non-binary,97300.0,Medical Specialist,PhD,Married,Houston,Texas,United States,57.0,2023-01-26
+CUST-0183,Andrew Martinez,56,Male,74300.0,Financial Analyst,Bachelor's,Married,Denver,Colorado,United States,51.0,2025-06-21
+CUST-0184,Christopher Garcia,33,Male,125500.0,Professor,PhD,Single,Dallas,Texas,United States,34.0,2025-09-05
+CUST-0185,Linda Clark,36,Female,42200.0,Technician,Associate Degree,Married,San Francisco,California,United States,43.0,2025-10-04
+CUST-0186,Jennifer Jackson,41,Female,58200.0,Technician,Associate Degree,Married,Phoenix,Arizona,United States,50.0,2023-11-02
+CUST-0187,Ronald Jackson,33,Male,37200.0,Sales Representative,Associate Degree,Married,Chicago,Illinois,United States,63.0,2024-05-23
+CUST-0188,Michael Moore,18,Male,19900.0,Construction Worker,High School,Married,Nashville,Tennessee,United States,99.0,2024-04-07
+CUST-0189,Deborah Taylor,37,Female,59700.0,Graphic Designer,Associate Degree,Married,Seattle,Washington,United States,58.0,2025-06-25
+CUST-0190,Karen Ramirez,40,Female,75800.0,Teacher,Bachelor's,Married,Indianapolis,Indiana,United States,62.0,2024-09-17
+CUST-0191,Andrew Martin,23,Male,20100.0,Retail Associate,High School,Single,Nashville,Tennessee,United States,100.0,2023-07-23
+CUST-0192,Edward Miller,48,Male,79800.0,HR Specialist,Bachelor's,Married,San Antonio,Texas,United States,42.0,2024-06-25
+CUST-0193,Kevin Williams,25,Male,17800.0,Food Service worker,High School,Married,San Diego,California,United States,41.0,2023-12-22
+CUST-0194,Emily Williams,31,Female,97300.0,Data Scientist,Master's,Single,New York,New York,United States,51.0,2025-04-16
+CUST-0195,Mark Thompson,56,Male,55200.0,Teacher,Bachelor's,Married,Denver,Colorado,United States,65.0,2024-08-19
+CUST-0196,John Davis,35,Male,51700.0,Accountant,Bachelor's,Single,San Jose,California,United States,41.0,2025-07-18
+CUST-0197,Robert Perez,47,Male,33400.0,Food Service worker,High School,Divorced,Dallas,Texas,United States,69.0,2024-02-10
+CUST-0198,Anthony Brown,43,Male,49100.0,Freelancer,High School,Single,San Diego,California,United States,65.0,2023-11-02
+CUST-0199,Ryan Rodriguez,46,Male,95600.0,Sales Manager,Bachelor's,Married,Phoenix,Arizona,United States,57.0,2023-05-27
+CUST-0200,John Garcia,56,Male,108500.0,Product Manager,Master's,Married,Nashville,Tennessee,United States,69.0,2024-08-14
+CUST-0201,Margaret Brown,30,Female,46500.0,Financial Analyst,Bachelor's,Married,San Jose,California,United States,44.0,2025-04-04
+CUST-0202,Paul Taylor,44,Non-binary,80500.0,Teacher,Bachelor's,Married,Denver,Colorado,United States,43.0,2025-06-15
+CUST-0203,Jennifer Martin,38,Female,81300.0,Software Engineer,Bachelor's,Single,Indianapolis,Indiana,United States,53.0,2024-10-22
+CUST-0204,Joshua Rodriguez,27,Male,25500.0,Retail Associate,High School,Married,Chicago,Illinois,United States,52.0,2024-04-13
+CUST-0205,Amanda Clark,23,Female,30200.0,Sales Manager,Bachelor's,Divorced,Atlanta,Georgia,United States,56.0,2023-02-12
+CUST-0206,Deborah Perez,58,Female,89400.0,Sales Manager,Bachelor's,Married,Dallas,Texas,United States,45.0,2023-03-24
+CUST-0207,Deborah Harris,45,Female,67700.0,Marketing Manager,Bachelor's,Divorced,Denver,Colorado,United States,28.0,2025-11-28
+CUST-0208,Carol Anderson,30,Female,68300.0,Accountant,Bachelor's,Married,Philadelphia,Pennsylvania,United States,57.0,2025-06-11
+CUST-0209,Kenneth Clark,33,Male,53300.0,Graphic Designer,Associate Degree,Single,Chicago,Illinois,United States,69.0,2025-08-20
+CUST-0210,Daniel Wilson,51,Male,76100.0,Accountant,Bachelor's,Married,Austin,Texas,United States,25.0,2023-08-03
+CUST-0211,Sharon Garcia,20,Female,22400.0,Sales Representative,Associate Degree,Single,Indianapolis,Indiana,United States,95.0,2025-10-11
+CUST-0212,Karen Perez,38,Female,87600.0,Financial Analyst,Bachelor's,Single,Miami,Florida,United States,32.0,2023-03-17
+CUST-0213,Mark Williams,50,Male,45700.0,Sales Representative,Associate Degree,Married,Dallas,Texas,United States,64.0,2024-10-24
+CUST-0214,Michael Harris,34,Male,77300.0,Financial Analyst,Bachelor's,Married,Boston,Massachusetts,United States,83.0,2023-01-03
+CUST-0215,Amanda Ramirez,39,Female,73500.0,School Principal,Master's,Single,Seattle,Washington,United States,49.0,2025-04-26
+CUST-0216,Patricia Miller,50,Female,107100.0,School Principal,Master's,Married,Jacksonville,Florida,United States,65.0,2025-10-17
+CUST-0217,Kenneth Anderson,39,Male,37400.0,Retail Associate,High School,Married,San Antonio,Texas,United States,65.0,2024-06-30
+CUST-0218,Emily Jones,51,Female,89200.0,Accountant,Bachelor's,Married,Seattle,Washington,United States,36.0,2025-09-19
+CUST-0219,Linda Smith,23,Female,16400.0,Customer Service,High School,Married,Nashville,Tennessee,United States,100.0,2024-05-05
+CUST-0220,Dorothy Garcia,43,Female,111500.0,Product Manager,Master's,Married,Miami,Florida,United States,72.0,2023-01-29
+CUST-0221,Emily Wilson,51,Female,88500.0,Software Engineer,Bachelor's,Married,San Diego,California,United States,69.0,2023-08-21
+CUST-0222,Mark Brown,41,Male,57800.0,HR Specialist,Bachelor's,Widowed,Phoenix,Arizona,United States,40.0,2025-10-17
+CUST-0223,Cynthia Thompson,41,Non-binary,88500.0,Accountant,Bachelor's,Married,Boston,Massachusetts,United States,58.0,2024-07-13
+CUST-0224,Sandra Clark,52,Female,92700.0,Financial Analyst,Bachelor's,Divorced,Denver,Colorado,United States,33.0,2024-05-14
+CUST-0225,Margaret Moore,36,Female,50300.0,Marketing Manager,Bachelor's,Married,San Francisco,California,United States,53.0,2024-01-26
+CUST-0226,Ryan Martin,57,Male,73100.0,Teacher,Bachelor's,Married,Phoenix,Arizona,United States,39.0,2023-05-23
+CUST-0227,Thomas Harris,57,Male,73700.0,Sales Manager,Bachelor's,Married,Indianapolis,Indiana,United States,67.0,2024-11-27
+CUST-0228,Ryan Sanchez,24,Male,48700.0,School Principal,Master's,Single,Dallas,Texas,United States,100.0,2023-01-06
+CUST-0229,Charles White,50,Male,93900.0,Accountant,Bachelor's,Married,Atlanta,Georgia,United States,88.0,2025-09-29
+CUST-0230,Sharon Jones,47,Female,101800.0,Financial Analyst,Bachelor's,Married,Miami,Florida,United States,71.0,2025-09-18
+CUST-0231,Daniel Hernandez,33,Male,71500.0,School Principal,Master's,Married,Miami,Florida,United States,47.0,2025-02-11
+CUST-0232,Mark Robinson,40,Male,81500.0,Accountant,Bachelor's,Married,San Antonio,Texas,United States,72.0,2024-05-04
+CUST-0233,Donna Gonzalez,23,Female,31300.0,Administrative Assistant,Associate Degree,Single,Indianapolis,Indiana,United States,74.0,2023-03-31
+CUST-0234,Christopher White,30,Male,47700.0,Financial Analyst,Bachelor's,Married,San Francisco,California,United States,56.0,2025-03-01
+CUST-0235,Amanda Sanchez,40,Female,82500.0,Sales Manager,Bachelor's,Single,Phoenix,Arizona,United States,72.0,2025-10-11
+CUST-0236,Patricia Jones,38,Female,61600.0,Teacher,Bachelor's,Single,Atlanta,Georgia,United States,52.0,2024-11-10
+CUST-0237,Sharon Brown,23,Female,35700.0,Sales Manager,Bachelor's,Single,Seattle,Washington,United States,67.0,2023-07-24
+CUST-0238,Kimberly Robinson,29,Female,50900.0,Financial Analyst,Bachelor's,Married,New York,New York,United States,74.0,2023-10-23
+CUST-0239,Sandra Ramirez,40,Female,40800.0,Administrative Assistant,Associate Degree,Married,Chicago,Illinois,United States,58.0,2025-08-19
+CUST-0240,Ronald Rodriguez,49,Male,76700.0,Accountant,Bachelor's,Married,Nashville,Tennessee,United States,85.0,2025-03-25
+CUST-0241,Carol Williams,28,Female,55300.0,Sales Manager,Bachelor's,Married,Austin,Texas,United States,94.0,2025-12-28
+CUST-0242,Betty Hernandez,53,Female,102700.0,Medical Specialist,PhD,Married,Miami,Florida,United States,91.0,2023-03-15
+CUST-0243,Joshua Williams,35,Male,81600.0,Data Scientist,Master's,Single,San Jose,California,United States,36.0,2024-04-10
+CUST-0244,George Williams,40,Male,83300.0,Financial Analyst,Bachelor's,Divorced,Houston,Texas,United States,28.0,2023-07-25
+CUST-0245,Margaret Garcia,52,Female,88000.0,HR Specialist,Bachelor's,Widowed,San Jose,California,United States,33.0,2023-03-01
+CUST-0246,Patricia Hernandez,29,Female,66000.0,Sales Manager,Bachelor's,Married,Los Angeles,California,United States,69.0,2024-08-23
+CUST-0247,Daniel Lopez,40,Male,74500.0,Financial Analyst,Bachelor's,Single,Phoenix,Arizona,United States,30.0,2024-05-15
+CUST-0248,Kimberly Wilson,51,Female,68900.0,Teacher,Bachelor's,Divorced,Philadelphia,Pennsylvania,United States,61.0,2023-12-15
+CUST-0249,David Williams,47,Male,60600.0,Nurse Aide,Associate Degree,Married,San Francisco,California,United States,54.0,2024-05-08
+CUST-0250,Donald Robinson,43,Male,116900.0,School Principal,Master's,Married,Phoenix,Arizona,United States,64.0,2024-04-20
+CUST-0251,Mark Lee,28,Male,61400.0,Accountant,Bachelor's,Single,Seattle,Washington,United States,50.0,2024-06-06
+CUST-0252,Amanda Smith,24,Female,41300.0,Sales Manager,Bachelor's,Single,Seattle,Washington,United States,37.0,2024-08-12
+CUST-0253,Amanda Moore,38,Female,89600.0,Marketing Manager,Bachelor's,Single,Chicago,Illinois,United States,50.0,2025-06-23
+CUST-0254,Nancy Jackson,34,Female,81300.0,Product Manager,Master's,Single,Indianapolis,Indiana,United States,66.0,2024-05-27
+CUST-0255,Mark Ramirez,38,Male,87300.0,Accountant,Bachelor's,Married,San Antonio,Texas,United States,51.0,2025-02-26
+CUST-0256,Jason Thomas,41,Male,117300.0,Senior Engineer,Master's,Married,San Diego,California,United States,79.0,2025-02-20
+CUST-0257,Andrew Lopez,25,Male,30800.0,Teacher,Bachelor's,Single,San Jose,California,United States,73.0,2024-08-27
+CUST-0258,James Clark,30,Male,26200.0,Customer Service,High School,Divorced,San Francisco,California,United States,67.0,2024-07-16
+CUST-0259,James Jackson,26,Male,35400.0,Sales Manager,Bachelor's,Married,Los Angeles,California,United States,75.0,2025-10-14
+CUST-0260,Rebecca Lewis,35,Female,87300.0,Accountant,Bachelor's,Single,San Diego,California,United States,74.0,2024-12-22
+CUST-0261,Joseph Lee,30,Male,41500.0,Marketing Manager,Bachelor's,Married,Nashville,Tennessee,United States,47.0,2024-05-28
+CUST-0262,Amanda Harris,52,Female,146000.0,Principal Scientist,PhD,Married,Houston,Texas,United States,84.0,2023-03-22
+CUST-0263,Karen Sanchez,22,Female,38900.0,Financial Analyst,Bachelor's,Single,Los Angeles,California,United States,74.0,2025-01-17
+CUST-0264,Melissa Jones,31,Female,50200.0,Software Engineer,Bachelor's,Single,San Jose,California,United States,13.0,2024-10-31
+CUST-0265,Melissa Wilson,18,Female,17200.0,Food Service worker,High School,Single,San Antonio,Texas,United States,80.0,2023-09-28
+CUST-0266,Carol Moore,41,Non-binary,104600.0,Product Manager,Master's,Single,Boston,Massachusetts,United States,75.0,2025-10-24
+CUST-0267,Ryan Rodriguez,41,Male,91600.0,Data Scientist,Master's,Married,Dallas,Texas,United States,38.0,2025-09-13
+CUST-0268,Stephanie Martinez,22,Female,47600.0,HR Specialist,Bachelor's,Single,Austin,Texas,United States,45.0,2023-08-24
+CUST-0269,Margaret Williams,41,Female,127100.0,Principal Scientist,PhD,Married,San Diego,California,United States,82.0,2025-03-24
+CUST-0270,Jason Sanchez,65,Male,93300.0,School Principal,Master's,Divorced,Jacksonville,Florida,United States,30.0,2023-07-04
+CUST-0271,Stephanie Gonzalez,38,Female,,,Bachelor's,,Dallas,Texas,United States,,2023-09-11
+CUST-0272,Margaret Lopez,33,Female,45800.0,HR Specialist,Bachelor's,Single,Dallas,Texas,United States,54.0,2025-02-19
+CUST-0273,Rebecca Lee,22,Female,47400.0,Accountant,Bachelor's,Single,Houston,Texas,United States,55.0,2024-04-23
+CUST-0274,Ashley Smith,47,Female,41100.0,Nurse Aide,Associate Degree,Married,Miami,Florida,United States,62.0,2024-11-02
+CUST-0275,Ryan Martin,57,Male,118800.0,Principal Scientist,PhD,Married,Chicago,Illinois,United States,55.0,2025-08-08
+CUST-0276,Ryan Thompson,43,Male,40000.0,Driver,High School,Married,Indianapolis,Indiana,United States,60.0,2023-08-27
+CUST-0277,William Johnson,41,Male,139500.0,Professor,PhD,Divorced,San Jose,California,United States,80.0,2025-10-05
+CUST-0278,Linda Brown,44,Female,73100.0,Marketing Manager,Bachelor's,Single,Miami,Florida,United States,68.0,2023-10-05
+CUST-0279,Betty Anderson,22,Female,30200.0,Sales Representative,Associate Degree,Single,Miami,Florida,United States,48.0,2025-05-08
+CUST-0280,Donna White,31,Female,43700.0,Administrative Assistant,Associate Degree,Married,Indianapolis,Indiana,United States,47.0,2023-07-22
+CUST-0281,Timothy Thomas,40,Male,98000.0,School Principal,Master's,Married,Indianapolis,Indiana,United States,56.0,2024-07-26
+CUST-0282,Patricia Thompson,45,Female,83300.0,Accountant,Bachelor's,Married,San Antonio,Texas,United States,69.0,2025-06-27
+CUST-0283,Jeffrey Davis,46,Non-binary,89200.0,Product Manager,Master's,Divorced,Houston,Texas,United States,42.0,2025-01-22
+CUST-0284,Emily Lewis,45,Female,106600.0,Research Analyst,Master's,Married,Jacksonville,Florida,United States,92.0,2023-05-05
+CUST-0285,Matthew Rodriguez,47,Male,94000.0,Marketing Manager,Bachelor's,Married,Houston,Texas,United States,57.0,2025-07-20
+CUST-0286,Robert Perez,35,Male,56500.0,Marketing Manager,Bachelor's,Married,Nashville,Tennessee,United States,39.0,2023-02-13
+CUST-0287,Patricia Sanchez,23,Female,47600.0,Accountant,Bachelor's,Single,San Diego,California,United States,76.0,2023-09-15
+CUST-0288,Stephanie Jackson,22,Female,18600.0,Food Service worker,High School,Married,Chicago,Illinois,United States,87.0,2024-02-29
+CUST-0289,Andrew Miller,37,Male,32800.0,Food Service worker,High School,Widowed,Austin,Texas,United States,54.0,2023-10-30
+CUST-0290,Ronald Lewis,40,Male,72800.0,Teacher,Bachelor's,Married,New York,New York,United States,65.0,2024-07-21
+CUST-0291,Sharon Jones,18,Female,15500.0,Food Service worker,High School,Single,Miami,Florida,United States,96.0,2024-05-28
+CUST-0292,Stephanie Garcia,31,Female,60300.0,Software Engineer,Bachelor's,Married,New York,New York,United States,54.0,2023-09-27
+CUST-0293,Mary Lopez,50,Female,96700.0,Sales Manager,Bachelor's,Married,San Diego,California,United States,60.0,2024-10-25
+CUST-0294,Mary Garcia,28,Female,27100.0,Driver,High School,Married,Los Angeles,California,United States,71.0,2023-09-17
+CUST-0295,Melissa Wilson,24,Female,39400.0,Teacher,Bachelor's,Single,Houston,Texas,United States,75.0,2023-05-11
+CUST-0296,Donald Anderson,50,Male,70400.0,Sales Representative,Associate Degree,Widowed,Boston,Massachusetts,United States,61.0,2023-08-12
+CUST-0297,Margaret Taylor,52,Female,76400.0,Marketing Manager,Bachelor's,Single,Nashville,Tennessee,United States,60.0,2023-03-30
+CUST-0298,Melissa Sanchez,60,Female,64600.0,Sales Manager,Bachelor's,Married,Boston,Massachusetts,United States,75.0,2024-09-09
+CUST-0299,Mark Lee,31,Male,35900.0,Retail Associate,High School,Single,Los Angeles,California,United States,33.0,2025-09-07
+CUST-0300,Jason Gonzalez,44,Male,79800.0,Financial Analyst,Bachelor's,Married,Houston,Texas,United States,44.0,2025-10-01
+CUST-0301,Brian Robinson,29,Male,29100.0,Construction Worker,High School,Married,Chicago,Illinois,United States,100.0,2023-06-15
+CUST-0302,Lisa Martin,23,Female,30900.0,Administrative Assistant,Associate Degree,Single,Chicago,Illinois,United States,82.0,2023-09-16
+CUST-0303,Sarah Martin,28,Female,20700.0,Customer Service,High School,Single,Atlanta,Georgia,United States,74.0,2024-10-27
+CUST-0304,Betty Martin,44,Female,64600.0,Nurse Aide,Associate Degree,Married,San Jose,California,United States,39.0,2025-07-18
+CUST-0305,Steven Martin,22,Male,50300.0,Financial Analyst,Bachelor's,Single,Houston,Texas,United States,83.0,2023-08-23
+CUST-0306,Jason Lee,38,Male,54900.0,HR Specialist,Bachelor's,Divorced,Miami,Florida,United States,59.0,2024-03-16
+CUST-0307,Anthony Anderson,42,Male,56700.0,Administrative Assistant,Associate Degree,Married,Indianapolis,Indiana,United States,33.0,2024-11-25
+CUST-0308,Timothy Anderson,31,Male,78900.0,Medical Specialist,PhD,Single,Indianapolis,Indiana,United States,69.0,2023-07-14
+CUST-0309,Christopher Wilson,36,Male,37900.0,Sales Representative,Associate Degree,Married,Dallas,Texas,United States,77.0,2025-02-05
+CUST-0310,Elizabeth Perez,40,Female,58300.0,Financial Analyst,Bachelor's,Married,Chicago,Illinois,United States,46.0,2023-07-06
+CUST-0311,Timothy Williams,43,Male,75800.0,Software Engineer,Bachelor's,Married,Indianapolis,Indiana,United States,65.0,2023-07-17
+CUST-0312,Melissa White,38,Female,72000.0,Accountant,Bachelor's,Married,Phoenix,Arizona,United States,41.0,2023-05-03
+CUST-0313,Andrew Moore,34,Male,77800.0,School Principal,Master's,Single,Austin,Texas,United States,40.0,2023-09-08
+CUST-0314,Sandra Lopez,41,Female,94400.0,Sales Manager,Bachelor's,Divorced,Indianapolis,Indiana,United States,48.0,2023-04-16
+CUST-0315,Charles Martin,48,Male,81800.0,Accountant,Bachelor's,Married,Jacksonville,Florida,United States,50.0,2023-08-01
+CUST-0316,Andrew Taylor,32,Male,77100.0,Marketing Manager,Bachelor's,Married,Phoenix,Arizona,United States,69.0,2025-09-14
+CUST-0317,Joseph Ramirez,49,Male,88100.0,Software Engineer,Bachelor's,Married,Jacksonville,Florida,United States,41.0,2025-01-22
+CUST-0318,Linda Harris,38,Female,82000.0,Accountant,Bachelor's,Single,Atlanta,Georgia,United States,64.0,2024-04-08
+CUST-0319,Stephanie Wilson,33,Female,77800.0,Sales Manager,Bachelor's,Single,Miami,Florida,United States,45.0,2023-02-23
+CUST-0320,Michelle Robinson,56,Female,64700.0,Sales Representative,Associate Degree,Single,New York,New York,United States,35.0,2024-01-05
+CUST-0321,Sarah Thompson,37,Female,78900.0,Sales Manager,Bachelor's,Divorced,San Jose,California,United States,58.0,2024-11-26
+CUST-0322,Nancy Smith,31,Female,29100.0,Administrative Assistant,Associate Degree,Single,Phoenix,Arizona,United States,74.0,2025-03-31
+CUST-0323,Jennifer Jones,44,Female,91300.0,HR Specialist,Bachelor's,Single,New York,New York,United States,56.0,2023-07-07
+CUST-0324,George Taylor,43,Male,93300.0,Data Scientist,Master's,Married,San Francisco,California,United States,71.0,2025-05-09
+CUST-0325,Mark Hernandez,24,Male,63600.0,Data Scientist,Master's,Single,Jacksonville,Florida,United States,60.0,2024-09-30
+CUST-0326,George Hernandez,43,Male,47100.0,Nurse Aide,Associate Degree,Single,Nashville,Tennessee,United States,60.0,2023-06-23
+CUST-0327,Jeffrey Johnson,57,Male,80500.0,Marketing Manager,Bachelor's,Married,Philadelphia,Pennsylvania,United States,47.0,2023-04-12
+CUST-0328,Kevin Williams,46,Male,83900.0,Product Manager,Master's,Married,Seattle,Washington,United States,51.0,2025-05-18
+CUST-0329,Ashley Martin,32,Female,73300.0,Financial Analyst,Bachelor's,Single,Indianapolis,Indiana,United States,55.0,2024-07-13
+CUST-0330,Richard Harris,51,Male,106900.0,School Principal,Master's,Married,Houston,Texas,United States,46.0,2024-12-07
+CUST-0331,Anthony Brown,39,Male,60000.0,Sales Representative,Associate Degree,Married,Atlanta,Georgia,United States,54.0,2025-09-23
+CUST-0332,Kimberly Perez,42,Female,81700.0,Accountant,Bachelor's,Married,Los Angeles,California,United States,48.0,2024-03-27
+CUST-0333,Matthew Martin,51,Male,75600.0,Software Engineer,Bachelor's,Married,New York,New York,United States,50.0,2024-02-23
+CUST-0334,Joshua Miller,24,Non-binary,25000.0,Food Service worker,High School,Single,Dallas,Texas,United States,76.0,2024-08-15
+CUST-0335,Christopher Brown,47,Male,125600.0,Senior Engineer,Master's,Married,Denver,Colorado,United States,63.0,2025-05-31
+CUST-0336,David Jones,38,Male,109200.0,Medical Specialist,PhD,Married,Miami,Florida,United States,83.0,2024-04-16
+CUST-0337,Kimberly Moore,33,Female,26600.0,Customer Service,High School,Single,Jacksonville,Florida,United States,87.0,2023-05-28
+CUST-0338,Matthew Ramirez,47,Male,72500.0,HR Specialist,Bachelor's,Married,Los Angeles,California,United States,27.0,2025-06-12
+CUST-0339,Mary Anderson,39,Female,30400.0,Retail Associate,High School,Married,Austin,Texas,United States,85.0,2025-05-29
+CUST-0340,Andrew Gonzalez,34,Male,54200.0,Graphic Designer,Associate Degree,Single,San Jose,California,United States,69.0,2023-08-24
+CUST-0341,Betty Smith,39,Female,38600.0,Driver,High School,Married,Philadelphia,Pennsylvania,United States,67.0,2025-07-31
+CUST-0342,Rebecca Thompson,30,Female,58600.0,Accountant,Bachelor's,Married,Chicago,Illinois,United States,24.0,2025-06-13
+CUST-0343,Sharon Brown,57,Female,84000.0,Marketing Manager,Bachelor's,Married,Indianapolis,Indiana,United States,71.0,2025-03-31
+CUST-0344,Steven Williams,35,Male,74000.0,Financial Analyst,Bachelor's,Married,San Jose,California,United States,39.0,2024-11-26
+CUST-0345,Jessica Hernandez,38,Female,55600.0,Sales Manager,Bachelor's,Married,Philadelphia,Pennsylvania,United States,77.0,2023-06-06
+CUST-0346,Steven Lee,30,Male,48300.0,Software Engineer,Bachelor's,Single,Boston,Massachusetts,United States,51.0,2025-11-10
+CUST-0347,Matthew Lewis,22,Non-binary,35800.0,Sales Manager,Bachelor's,Single,Jacksonville,Florida,United States,76.0,2024-12-20
+CUST-0348,George Clark,34,Male,68600.0,HR Specialist,Bachelor's,Married,Phoenix,Arizona,United States,40.0,2024-04-28
+CUST-0349,Linda Jones,32,Female,45000.0,Sales Representative,Associate Degree,Single,San Antonio,Texas,United States,62.0,2023-12-22
+CUST-0350,Joshua Jones,50,Male,91000.0,Sales Manager,Bachelor's,Married,Chicago,Illinois,United States,52.0,2023-12-29
+CUST-0351,Michelle Lee,22,Non-binary,19100.0,Construction Worker,High School,Single,Seattle,Washington,United States,55.0,2025-07-08
+CUST-0352,Amanda Robinson,22,Female,51600.0,Teacher,Bachelor's,Single,Nashville,Tennessee,United States,83.0,2024-10-23
+CUST-0353,Sharon Lee,25,Female,15100.0,Driver,High School,Single,Phoenix,Arizona,United States,80.0,2025-06-19
+CUST-0354,Jennifer Thomas,34,Female,60900.0,Financial Analyst,Bachelor's,Married,San Jose,California,United States,38.0,2024-07-16
+CUST-0355,Andrew Johnson,36,Male,64300.0,Accountant,Bachelor's,Single,Boston,Massachusetts,United States,53.0,2023-06-01
+CUST-0356,Karen Anderson,24,Female,29500.0,Financial Analyst,Bachelor's,Single,Los Angeles,California,United States,99.0,2023-04-27
+CUST-0357,Nancy Clark,52,Female,82500.0,Product Manager,Master's,Married,Chicago,Illinois,United States,56.0,2023-07-04
+CUST-0358,Michelle Martin,18,Female,19300.0,Freelancer,High School,Single,San Francisco,California,United States,79.0,2025-08-05
+CUST-0359,Andrew Moore,31,Male,60200.0,Sales Manager,Bachelor's,Single,Los Angeles,California,United States,53.0,2025-07-10
+CUST-0360,Ryan Sanchez,49,Male,78500.0,Teacher,Bachelor's,Married,San Antonio,Texas,United States,58.0,2024-10-20
+CUST-0361,Michelle Thomas,45,Female,65800.0,Nurse Aide,Associate Degree,Married,Phoenix,Arizona,United States,41.0,2023-05-07
+CUST-0362,Margaret Brown,40,Female,105000.0,Product Manager,Master's,Married,Chicago,Illinois,United States,79.0,2025-10-30
+CUST-0363,Kenneth Garcia,50,Male,66000.0,Software Engineer,Bachelor's,Married,San Diego,California,United States,68.0,2025-06-15
+CUST-0364,Mark Taylor,26,Male,15200.0,Freelancer,High School,Single,Nashville,Tennessee,United States,89.0,2023-11-22
+CUST-0365,Nancy Lopez,31,Female,51900.0,Accountant,Bachelor's,Married,San Francisco,California,United States,48.0,2025-04-17
+CUST-0366,Deborah Hernandez,23,Female,39900.0,HR Specialist,Bachelor's,Divorced,Nashville,Tennessee,United States,69.0,2023-04-18
+CUST-0367,Stephanie Lee,25,Female,25500.0,Customer Service,High School,Married,Austin,Texas,United States,77.0,2023-05-15
+CUST-0368,Christopher Brown,29,Male,18700.0,Freelancer,High School,Single,San Francisco,California,United States,72.0,2024-08-04
+CUST-0369,Sarah White,44,Female,101600.0,Sales Manager,Bachelor's,Single,Nashville,Tennessee,United States,62.0,2023-11-04
+CUST-0370,Christopher Williams,54,Male,90800.0,School Principal,Master's,Widowed,Phoenix,Arizona,United States,57.0,2024-12-17
+CUST-0371,Karen Lee,22,Female,32900.0,HR Specialist,Bachelor's,Single,San Francisco,California,United States,61.0,2023-09-22
+CUST-0372,Michelle Thompson,45,Female,72000.0,Software Engineer,Bachelor's,Married,San Jose,California,United States,59.0,2025-02-10
+CUST-0373,Kenneth Sanchez,32,Male,53400.0,Sales Representative,Associate Degree,Single,Phoenix,Arizona,United States,44.0,2025-12-14
+CUST-0374,Jennifer Lee,25,Female,43900.0,HR Specialist,Bachelor's,Married,Indianapolis,Indiana,United States,73.0,2025-11-07
+CUST-0375,Nancy Smith,51,Female,67300.0,Accountant,Bachelor's,Married,San Jose,California,United States,81.0,2024-01-05
+CUST-0376,Richard Hernandez,56,Male,47700.0,Construction Worker,High School,Married,San Antonio,Texas,United States,29.0,2024-04-08
+CUST-0377,Elizabeth Jones,51,Female,94600.0,Software Engineer,Bachelor's,Single,San Jose,California,United States,53.0,2023-07-27
+CUST-0378,Steven Harris,48,Male,85600.0,School Principal,Master's,Divorced,Boston,Massachusetts,United States,46.0,2023-03-19
+CUST-0379,Kevin Hernandez,59,Male,113200.0,Executive Director,PhD,Married,Phoenix,Arizona,United States,66.0,2025-02-10
+CUST-0380,William Garcia,27,Male,31600.0,Administrative Assistant,Associate Degree,Married,Nashville,Tennessee,United States,98.0,2023-12-06
+CUST-0381,Melissa Anderson,41,Female,117200.0,Senior Engineer,Master's,Divorced,Indianapolis,Indiana,United States,71.0,2025-01-16
+CUST-0382,Amanda White,46,Female,133200.0,Principal Scientist,PhD,Divorced,Seattle,Washington,United States,64.0,2024-08-06
+CUST-0383,Deborah White,48,Female,133200.0,Management Consultant,Master's,Married,San Diego,California,United States,22.0,2025-12-29
+CUST-0384,Joseph Martinez,51,Male,64200.0,Sales Manager,Bachelor's,Married,Denver,Colorado,United States,66.0,2024-02-02
+CUST-0385,Daniel Perez,30,Male,69800.0,Teacher,Bachelor's,Single,Seattle,Washington,United States,64.0,2025-08-03
+CUST-0386,Edward Martinez,57,Male,92000.0,Medical Specialist,PhD,Married,Boston,Massachusetts,United States,59.0,2025-12-16
+CUST-0387,Sandra Garcia,34,Female,99300.0,Data Scientist,Master's,Married,Nashville,Tennessee,United States,58.0,2023-10-11
+CUST-0388,Sharon Rodriguez,45,Female,105400.0,Senior Engineer,Master's,Single,Denver,Colorado,United States,83.0,2025-01-30
+CUST-0389,Paul Robinson,29,Male,40700.0,Software Engineer,Bachelor's,Single,Boston,Massachusetts,United States,67.0,2023-09-13
+CUST-0390,Karen Williams,24,Female,53600.0,Data Scientist,Master's,Single,Dallas,Texas,United States,73.0,2025-07-09
+CUST-0391,Laura Taylor,22,Female,35800.0,Marketing Manager,Bachelor's,Single,Indianapolis,Indiana,United States,66.0,2023-07-07
+CUST-0392,Cynthia Davis,51,Female,104700.0,Management Consultant,Master's,Married,Jacksonville,Florida,United States,64.0,2023-02-24
+CUST-0393,Anthony Johnson,38,Male,79900.0,Financial Analyst,Bachelor's,Single,Boston,Massachusetts,United States,56.0,2025-02-04
+CUST-0394,Joseph Gonzalez,24,Male,57400.0,Senior Engineer,Master's,Single,Jacksonville,Florida,United States,72.0,2024-04-04
+CUST-0395,James Hernandez,47,Male,96000.0,Software Engineer,Bachelor's,Divorced,Austin,Texas,United States,37.0,2023-10-27
+CUST-0396,Elizabeth Johnson,42,Female,78800.0,Accountant,Bachelor's,Married,Denver,Colorado,United States,44.0,2023-10-12
+CUST-0397,Edward Thompson,24,Male,18100.0,Construction Worker,High School,Single,Seattle,Washington,United States,80.0,2023-01-11
+CUST-0398,Jeffrey Williams,34,Male,47200.0,Software Engineer,Bachelor's,Married,Dallas,Texas,United States,54.0,2024-03-17
+CUST-0399,Timothy Jones,30,Male,48100.0,Teacher,Bachelor's,Single,Nashville,Tennessee,United States,47.0,2025-12-16
+CUST-0400,Sandra Brown,41,Female,96100.0,Sales Manager,Bachelor's,Married,San Jose,California,United States,54.0,2024-05-01
+CUST-0401,Charles Brown,50,Male,129200.0,Professor,PhD,Married,San Diego,California,United States,58.0,2025-05-09
+CUST-0402,Carol Sanchez,49,Female,94000.0,Teacher,Bachelor's,Divorced,Seattle,Washington,United States,70.0,2023-05-09
+CUST-0403,Linda Clark,30,Female,59900.0,Financial Analyst,Bachelor's,Married,Nashville,Tennessee,United States,47.0,2023-02-03
+CUST-0404,Kenneth Taylor,38,Male,71900.0,Teacher,Bachelor's,Married,San Diego,California,United States,61.0,2023-10-22
+CUST-0405,Charles Wilson,31,Male,55500.0,Software Engineer,Bachelor's,Married,Nashville,Tennessee,United States,49.0,2024-12-23
+CUST-0406,Jessica Jackson,48,Female,130400.0,Management Consultant,Master's,Married,Philadelphia,Pennsylvania,United States,49.0,2023-06-25
+CUST-0407,Steven Lopez,22,Male,44500.0,Software Engineer,Bachelor's,Single,Boston,Massachusetts,United States,82.0,2025-11-05
+CUST-0408,Stephanie Taylor,23,Female,33900.0,Teacher,Bachelor's,Single,New York,New York,United States,100.0,2025-03-10
+CUST-0409,Sharon Thomas,28,Female,34300.0,Technician,Associate Degree,Single,San Francisco,California,United States,75.0,2025-02-03
+CUST-0410,Thomas White,39,Male,93000.0,Senior Engineer,Master's,Married,Jacksonville,Florida,United States,37.0,2023-05-19
+CUST-0411,Nancy Davis,37,Female,72800.0,HR Specialist,Bachelor's,Divorced,Houston,Texas,United States,48.0,2024-11-11
+CUST-0412,Elizabeth Johnson,46,Female,103800.0,Accountant,Bachelor's,Married,Miami,Florida,United States,77.0,2024-11-24
+CUST-0413,Timothy Lee,36,Male,29900.0,Food Service worker,High School,Single,Seattle,Washington,United States,68.0,2025-09-07
+CUST-0414,Kenneth Garcia,35,Male,43700.0,Administrative Assistant,Associate Degree,Single,Chicago,Illinois,United States,75.0,2025-07-26
+CUST-0415,John Martinez,35,Male,34300.0,Administrative Assistant,Associate Degree,Married,Los Angeles,California,United States,60.0,2024-02-13
+CUST-0416,Laura Johnson,39,Female,87300.0,Product Manager,Master's,Single,San Jose,California,United States,74.0,2025-11-21
+CUST-0417,Matthew Clark,32,Male,41600.0,Nurse Aide,Associate Degree,Married,Denver,Colorado,United States,27.0,2024-06-02
+CUST-0418,John Harris,48,Male,105000.0,Principal Scientist,PhD,Divorced,San Jose,California,United States,70.0,2025-01-01
+CUST-0419,Jason Harris,29,Male,42100.0,Technician,Associate Degree,Married,Austin,Texas,United States,65.0,2024-07-13
+CUST-0420,Linda Sanchez,34,Female,35600.0,Driver,High School,Single,Indianapolis,Indiana,United States,77.0,2025-03-30
+CUST-0421,George Anderson,35,Male,83200.0,Financial Analyst,Bachelor's,Married,Austin,Texas,United States,58.0,2024-01-18
+CUST-0422,Ashley Thompson,21,Female,25400.0,Construction Worker,High School,Single,Jacksonville,Florida,United States,100.0,2025-11-29
+CUST-0423,Sarah Sanchez,56,Female,46200.0,Technician,Associate Degree,Single,Indianapolis,Indiana,United States,52.0,2023-06-11
+CUST-0424,Sandra Martin,22,Female,33100.0,Sales Manager,Bachelor's,Single,Philadelphia,Pennsylvania,United States,100.0,2024-08-24
+CUST-0425,Christopher Brown,29,Male,30000.0,Technician,Associate Degree,Divorced,Austin,Texas,United States,86.0,2024-08-28
+CUST-0426,Karen Anderson,32,Female,108600.0,Executive Director,PhD,Married,Indianapolis,Indiana,United States,73.0,2023-12-08
+CUST-0427,Brian Anderson,43,Male,64400.0,Accountant,Bachelor's,Married,Seattle,Washington,United States,52.0,2023-03-28
+CUST-0428,George Ramirez,46,Male,65800.0,Accountant,Bachelor's,Married,Nashville,Tennessee,United States,32.0,2025-06-09
+CUST-0429,Sarah Lee,38,Female,88500.0,Senior Engineer,Master's,Single,Chicago,Illinois,United States,51.0,2025-04-11
+CUST-0430,Nancy Taylor,20,Female,34000.0,Administrative Assistant,Associate Degree,Single,New York,New York,United States,87.0,2023-10-20
+CUST-0431,Sharon Martin,25,Female,22000.0,Customer Service,High School,Married,Seattle,Washington,United States,77.0,2023-03-13
+CUST-0432,William Williams,42,Male,40400.0,Administrative Assistant,Associate Degree,Widowed,Jacksonville,Florida,United States,49.0,2025-01-11
+CUST-0433,Betty Jackson,55,Female,98000.0,Software Engineer,Bachelor's,Divorced,Nashville,Tennessee,United States,42.0,2023-11-11
+CUST-0434,Amanda Anderson,29,Female,48100.0,Accountant,Bachelor's,Married,Jacksonville,Florida,United States,81.0,2025-06-28
+CUST-0435,Deborah Williams,34,Female,33600.0,Nurse Aide,Associate Degree,Single,Phoenix,Arizona,United States,45.0,2025-12-20
+CUST-0436,Daniel Gonzalez,29,Male,37900.0,Sales Representative,Associate Degree,Divorced,Dallas,Texas,United States,88.0,2024-05-26
+CUST-0437,Michael Smith,57,Male,68900.0,HR Specialist,Bachelor's,Married,Philadelphia,Pennsylvania,United States,53.0,2025-10-19
+CUST-0438,Kimberly Gonzalez,39,Female,97100.0,School Principal,Master's,Married,Houston,Texas,United States,65.0,2024-06-20
+CUST-0439,Deborah Rodriguez,20,Female,34100.0,Graphic Designer,Associate Degree,Single,San Antonio,Texas,United States,83.0,2024-08-07
+CUST-0440,Brian Robinson,18,Male,24000.0,Construction Worker,High School,Single,San Antonio,Texas,United States,80.0,2023-09-09
+CUST-0441,William Ramirez,46,Male,99100.0,Software Engineer,Bachelor's,Married,Seattle,Washington,United States,69.0,2023-12-20
+CUST-0442,Laura Thompson,28,Female,39200.0,Graphic Designer,Associate Degree,Single,Chicago,Illinois,United States,76.0,2024-10-16
+CUST-0443,Kevin Lopez,29,Male,44100.0,HR Specialist,Bachelor's,Divorced,Chicago,Illinois,United States,70.0,2024-08-17
+CUST-0444,Jeffrey Martinez,46,Male,97800.0,Sales Manager,Bachelor's,Married,Philadelphia,Pennsylvania,United States,34.0,2023-12-23
+CUST-0445,Ronald Lopez,52,Male,65900.0,Teacher,Bachelor's,Divorced,San Diego,California,United States,37.0,2023-09-06
+CUST-0446,Richard Sanchez,35,Male,97200.0,Data Scientist,Master's,Married,San Diego,California,United States,73.0,2025-10-08
+CUST-0447,James Lopez,28,Male,51500.0,Teacher,Bachelor's,Married,Atlanta,Georgia,United States,77.0,2025-01-25
+CUST-0448,Margaret Sanchez,36,Female,38700.0,Freelancer,High School,Single,Phoenix,Arizona,United States,37.0,2023-06-26
+CUST-0449,Jennifer Martinez,49,Female,50200.0,Construction Worker,High School,Married,Denver,Colorado,United States,98.0,2025-12-12
+CUST-0450,Sandra Harris,34,Female,73200.0,Financial Analyst,Bachelor's,Divorced,Atlanta,Georgia,United States,78.0,2023-06-01
+CUST-0451,Elizabeth Hernandez,51,Female,96800.0,Research Analyst,Master's,Married,Chicago,Illinois,United States,42.0,2025-07-10
+CUST-0452,Mark Perez,52,Male,141200.0,Executive Director,PhD,Married,Jacksonville,Florida,United States,78.0,2023-09-20
+CUST-0453,Laura Clark,24,Female,46400.0,Sales Manager,Bachelor's,Single,Miami,Florida,United States,64.0,2024-01-08
+CUST-0454,Edward Jones,18,Male,23800.0,Construction Worker,High School,Single,Boston,Massachusetts,United States,72.0,2023-04-24
+CUST-0455,Rebecca Brown,48,Female,167300.0,Executive Director,PhD,Married,Phoenix,Arizona,United States,57.0,2024-09-14
+CUST-0456,David Garcia,24,Male,64700.0,Product Manager,Master's,Single,San Diego,California,United States,86.0,2024-12-09
+CUST-0457,Steven Lewis,46,Male,95400.0,Accountant,Bachelor's,Married,Chicago,Illinois,United States,46.0,2024-05-28
+CUST-0458,Richard Lee,52,Male,58100.0,Teacher,Bachelor's,Divorced,Dallas,Texas,United States,55.0,2023-09-14
+CUST-0459,Carol Martinez,18,Female,18500.0,Freelancer,High School,Single,Miami,Florida,United States,84.0,2023-07-11
+CUST-0460,Kimberly Lee,30,Female,64300.0,Marketing Manager,Bachelor's,Single,Atlanta,Georgia,United States,75.0,2023-11-12
+CUST-0461,David Perez,24,Male,38000.0,Teacher,Bachelor's,Single,Nashville,Tennessee,United States,96.0,2024-11-22
+CUST-0462,Rebecca Robinson,51,Female,77400.0,Teacher,Bachelor's,Married,Los Angeles,California,United States,73.0,2023-02-28
+CUST-0463,Jennifer Johnson,20,Female,25700.0,Customer Service,High School,Single,Atlanta,Georgia,United States,63.0,2024-06-26
+CUST-0464,Kenneth Miller,35,Male,76000.0,Sales Manager,Bachelor's,Married,Atlanta,Georgia,United States,38.0,2025-05-03
+CUST-0465,Joshua Lee,22,Male,40600.0,Software Engineer,Bachelor's,Single,Denver,Colorado,United States,60.0,2024-08-16
+CUST-0466,Kenneth Martinez,36,Male,36800.0,Graphic Designer,Associate Degree,Married,San Diego,California,United States,61.0,2025-04-11
+CUST-0467,Charles Anderson,42,Male,143100.0,Professor,PhD,Married,Los Angeles,California,United States,62.0,2023-11-20
+CUST-0468,Margaret Wilson,42,Female,58100.0,Graphic Designer,Associate Degree,Married,Seattle,Washington,United States,34.0,2024-02-22
+CUST-0469,Christopher Martin,45,Male,43500.0,Administrative Assistant,Associate Degree,Divorced,Austin,Texas,United States,56.0,2024-10-15
+CUST-0470,George Ramirez,48,Male,112500.0,Product Manager,Master's,Married,San Francisco,California,United States,72.0,2023-09-25
+CUST-0471,Deborah Lopez,35,Female,58500.0,Teacher,Bachelor's,Married,Miami,Florida,United States,51.0,2023-08-06
+CUST-0472,Christopher Davis,59,Male,133800.0,Medical Specialist,PhD,Married,Houston,Texas,United States,61.0,2024-07-01
+CUST-0473,Jeffrey Davis,29,Non-binary,29400.0,Food Service worker,High School,Single,Houston,Texas,United States,75.0,2023-04-14
+CUST-0474,Karen Gonzalez,32,Female,43800.0,Sales Manager,Bachelor's,Married,Nashville,Tennessee,United States,27.0,2025-05-06
+CUST-0475,Jessica Ramirez,22,Female,31400.0,Marketing Manager,Bachelor's,Single,Austin,Texas,United States,88.0,2024-10-02
+CUST-0476,Richard Harris,33,Male,71000.0,Data Scientist,Master's,Single,Denver,Colorado,United States,41.0,2025-11-20
+CUST-0477,Mark Thomas,46,Male,62000.0,Accountant,Bachelor's,Married,Denver,Colorado,United States,74.0,2023-02-17
+CUST-0478,Jennifer Gonzalez,47,Female,109700.0,School Principal,Master's,Divorced,Seattle,Washington,United States,74.0,2024-05-08
+CUST-0479,Richard Jackson,48,Male,,,Bachelor's,,Los Angeles,California,United States,,2023-04-14
+CUST-0480,Charles Thomas,53,Male,96600.0,School Principal,Master's,Married,Denver,Colorado,United States,87.0,2024-08-08
+CUST-0481,Emily Smith,35,Female,58300.0,Sales Manager,Bachelor's,Married,Houston,Texas,United States,73.0,2025-06-01
+CUST-0482,Elizabeth Lewis,61,Female,51100.0,Accountant,Bachelor's,Widowed,Jacksonville,Florida,United States,28.0,2025-04-05
+CUST-0483,Nancy Johnson,29,Female,36300.0,Graphic Designer,Associate Degree,Single,Los Angeles,California,United States,77.0,2024-02-03
+CUST-0484,Daniel Moore,32,Male,52600.0,Accountant,Bachelor's,Married,Chicago,Illinois,United States,73.0,2025-03-02
+CUST-0485,Steven Anderson,42,Male,60400.0,Nurse Aide,Associate Degree,Divorced,Dallas,Texas,United States,57.0,2023-09-01
+CUST-0486,William Brown,22,Male,28900.0,Graphic Designer,Associate Degree,Single,Jacksonville,Florida,United States,65.0,2024-11-25
+CUST-0487,Paul Lopez,43,Male,98700.0,Sales Manager,Bachelor's,Married,Phoenix,Arizona,United States,60.0,2024-02-12
+CUST-0488,Michelle Taylor,39,Female,91500.0,Financial Analyst,Bachelor's,Divorced,Boston,Massachusetts,United States,18.0,2023-03-24
+CUST-0489,John Johnson,40,Male,92400.0,Marketing Manager,Bachelor's,Married,Austin,Texas,United States,96.0,2025-08-28
+CUST-0490,Kimberly Anderson,46,Female,113400.0,Data Scientist,Master's,Married,Nashville,Tennessee,United States,76.0,2025-11-21
+CUST-0491,William Hernandez,44,Male,63000.0,Teacher,Bachelor's,Married,Austin,Texas,United States,38.0,2023-11-29
+CUST-0492,Matthew Martin,39,Male,29900.0,Customer Service,High School,Married,San Jose,California,United States,73.0,2024-11-19
+CUST-0493,Steven Clark,22,Male,17000.0,Freelancer,High School,Single,Miami,Florida,United States,59.0,2025-09-30
+CUST-0494,Dorothy Jackson,22,Female,51700.0,Accountant,Bachelor's,Single,Denver,Colorado,United States,61.0,2023-02-04
+CUST-0495,Nancy Hernandez,22,Female,,,Bachelor's,,Houston,Texas,United States,,2025-05-03
+CUST-0496,Donna Martinez,20,Female,30500.0,Technician,Associate Degree,Married,Nashville,Tennessee,United States,78.0,2025-08-29
+CUST-0497,Sarah Lee,20,Female,16000.0,Freelancer,High School,Single,Atlanta,Georgia,United States,81.0,2024-04-11
+CUST-0498,Melissa Johnson,43,Female,55500.0,Nurse Aide,Associate Degree,Married,Denver,Colorado,United States,48.0,2023-12-16
+CUST-0499,Steven Lee,56,Male,41800.0,Customer Service,High School,Married,Nashville,Tennessee,United States,35.0,2025-02-17
+CUST-0500,William Clark,32,Male,35500.0,Customer Service,High School,Married,San Diego,California,United States,86.0,2023-03-06
+CUST-0501,Donna Thompson,51,Female,66500.0,Software Engineer,Bachelor's,Married,San Antonio,Texas,United States,42.0,2023-02-08
+CUST-0502,Margaret Hernandez,33,Female,97400.0,Management Consultant,Master's,Single,Phoenix,Arizona,United States,51.0,2025-04-25
+CUST-0503,Dorothy Miller,43,Female,41600.0,Graphic Designer,Associate Degree,Divorced,Boston,Massachusetts,United States,18.0,2025-08-23
+CUST-0504,Sharon Ramirez,42,Female,49900.0,Customer Service,High School,Married,Los Angeles,California,United States,44.0,2023-10-10
+CUST-0505,Kimberly Miller,30,Female,41700.0,Teacher,Bachelor's,Single,Austin,Texas,United States,34.0,2025-09-06
+CUST-0506,Steven Gonzalez,48,Male,58900.0,Accountant,Bachelor's,Married,Philadelphia,Pennsylvania,United States,71.0,2025-07-30
+CUST-0507,Ryan Moore,35,Male,78700.0,Accountant,Bachelor's,Married,Miami,Florida,United States,51.0,2024-12-26
+CUST-0508,Amanda Harris,34,Female,37100.0,Customer Service,High School,Married,Dallas,Texas,United States,81.0,2025-09-18
+CUST-0509,Susan Davis,42,Female,89900.0,Accountant,Bachelor's,Married,Miami,Florida,United States,39.0,2024-09-03
+CUST-0510,Joseph Martinez,37,Male,57200.0,Sales Representative,Associate Degree,Divorced,San Antonio,Texas,United States,58.0,2025-09-28
+CUST-0511,Lisa Thomas,40,Female,61600.0,Accountant,Bachelor's,Married,Miami,Florida,United States,66.0,2024-07-14
+CUST-0512,Charles Brown,27,Male,39000.0,Teacher,Bachelor's,Single,Miami,Florida,United States,68.0,2025-02-16
+CUST-0513,Jeffrey Gonzalez,38,Male,55900.0,Sales Manager,Bachelor's,Single,Jacksonville,Florida,United States,65.0,2023-10-27
+CUST-0514,Karen Johnson,44,Female,70100.0,Accountant,Bachelor's,Married,Chicago,Illinois,United States,67.0,2024-12-10
+CUST-0515,Cynthia Anderson,35,Female,40900.0,Sales Representative,Associate Degree,Single,Denver,Colorado,United States,60.0,2024-03-14
+CUST-0516,Richard Clark,43,Male,87200.0,Teacher,Bachelor's,Married,Dallas,Texas,United States,31.0,2024-07-10
+CUST-0517,Elizabeth Brown,34,Female,95900.0,School Principal,Master's,Single,Atlanta,Georgia,United States,60.0,2024-05-05
+CUST-0518,Joseph Johnson,42,Male,86500.0,HR Specialist,Bachelor's,Single,Boston,Massachusetts,United States,28.0,2024-04-07
+CUST-0519,Kenneth Davis,38,Male,123700.0,Senior Engineer,Master's,Divorced,Houston,Texas,United States,77.0,2025-04-26
+CUST-0520,Lisa Thompson,47,Female,82200.0,Management Consultant,Master's,Single,Houston,Texas,United States,28.0,2023-10-09
+CUST-0521,James Moore,47,Non-binary,105100.0,Marketing Manager,Bachelor's,Divorced,Indianapolis,Indiana,United States,76.0,2025-09-01
+CUST-0522,Donald Lee,19,Male,18600.0,Food Service worker,High School,Single,San Jose,California,United States,74.0,2024-10-19
+CUST-0523,Karen Lee,50,Female,58900.0,Software Engineer,Bachelor's,Married,Chicago,Illinois,United States,32.0,2024-04-20
+CUST-0524,Emily White,42,Female,84600.0,HR Specialist,Bachelor's,Married,Los Angeles,California,United States,68.0,2023-12-25
+CUST-0525,Sandra Lewis,39,Female,72800.0,Sales Manager,Bachelor's,Married,Philadelphia,Pennsylvania,United States,52.0,2023-03-16
+CUST-0526,Rebecca Gonzalez,43,Female,99400.0,Sales Manager,Bachelor's,Divorced,Denver,Colorado,United States,31.0,2024-01-17
+CUST-0527,Ryan White,45,Male,60400.0,Sales Manager,Bachelor's,Married,San Jose,California,United States,65.0,2023-03-18
+CUST-0528,James Martinez,25,Male,33200.0,Teacher,Bachelor's,Divorced,Nashville,Tennessee,United States,100.0,2023-08-08
+CUST-0529,Cynthia Hernandez,50,Female,65500.0,Accountant,Bachelor's,Married,Seattle,Washington,United States,72.0,2025-12-09
+CUST-0530,Ashley Lewis,44,Female,88300.0,Marketing Manager,Bachelor's,Married,Boston,Massachusetts,United States,38.0,2025-08-16
+CUST-0531,Sarah Miller,51,Female,65900.0,Technician,Associate Degree,Divorced,Austin,Texas,United States,64.0,2023-11-29
+CUST-0532,Melissa Anderson,22,Female,42600.0,HR Specialist,Bachelor's,Single,Dallas,Texas,United States,65.0,2024-01-17
+CUST-0533,James White,61,Male,66200.0,Product Manager,Master's,Married,San Jose,California,United States,63.0,2024-01-31
+CUST-0534,David Martin,40,Male,93400.0,Sales Manager,Bachelor's,Divorced,San Francisco,California,United States,40.0,2025-05-25
+CUST-0535,Kimberly Hernandez,40,Female,62200.0,Technician,Associate Degree,Married,San Francisco,California,United States,39.0,2023-07-15
+CUST-0536,Daniel Jones,32,Non-binary,29400.0,Construction Worker,High School,Divorced,Austin,Texas,United States,72.0,2024-05-23
+CUST-0537,Mary Rodriguez,24,Female,23800.0,Construction Worker,High School,Married,San Diego,California,United States,75.0,2025-07-03
+CUST-0538,Deborah Rodriguez,39,Female,82200.0,Product Manager,Master's,Single,San Jose,California,United States,40.0,2023-01-24
+CUST-0539,Thomas Lee,32,Male,48700.0,Accountant,Bachelor's,Single,San Diego,California,United States,47.0,2023-05-08
+CUST-0540,Betty Brown,41,Non-binary,119200.0,Management Consultant,Master's,Married,San Jose,California,United States,74.0,2023-11-24
+CUST-0541,Matthew Perez,28,Male,31200.0,Nurse Aide,Associate Degree,Single,San Jose,California,United States,72.0,2023-08-29
+CUST-0542,Carol Robinson,35,Female,30500.0,Driver,High School,Single,Jacksonville,Florida,United States,51.0,2024-03-28
+CUST-0543,Jessica Jones,33,Female,45500.0,Graphic Designer,Associate Degree,Single,Phoenix,Arizona,United States,39.0,2025-07-20
+CUST-0544,Melissa Martin,31,Female,30700.0,Driver,High School,Single,Indianapolis,Indiana,United States,100.0,2025-08-22
+CUST-0545,Edward Moore,37,Male,85300.0,Sales Manager,Bachelor's,Single,San Antonio,Texas,United States,39.0,2024-05-21
+CUST-0546,Kevin Harris,58,Male,80800.0,Teacher,Bachelor's,Married,Chicago,Illinois,United States,47.0,2025-12-12
+CUST-0547,Margaret Taylor,46,Female,136500.0,Research Analyst,Master's,Divorced,Jacksonville,Florida,United States,38.0,2023-06-09
+CUST-0548,Cynthia Jackson,37,Female,71700.0,Software Engineer,Bachelor's,Married,Los Angeles,California,United States,30.0,2025-11-01
+CUST-0549,Susan Jackson,52,Female,95000.0,School Principal,Master's,Married,Phoenix,Arizona,United States,46.0,2023-12-03
+CUST-0550,Christopher Ramirez,39,Male,80200.0,School Principal,Master's,Divorced,Seattle,Washington,United States,47.0,2023-08-27
+CUST-0551,Amanda Miller,64,Female,62800.0,HR Specialist,Bachelor's,Married,Atlanta,Georgia,United States,37.0,2025-09-28
+CUST-0552,Robert Lewis,40,Male,67000.0,Teacher,Bachelor's,Married,Seattle,Washington,United States,35.0,2023-04-24
+CUST-0553,Mark Jones,27,Male,40200.0,Nurse Aide,Associate Degree,Divorced,Indianapolis,Indiana,United States,82.0,2025-07-24
+CUST-0554,Donna Johnson,42,Female,29700.0,Freelancer,High School,Married,Seattle,Washington,United States,52.0,2024-09-23
+CUST-0555,Melissa Smith,36,Female,77000.0,Management Consultant,Master's,Married,Dallas,Texas,United States,59.0,2023-01-07
+CUST-0556,George Miller,32,Male,96600.0,School Principal,Master's,Single,Chicago,Illinois,United States,38.0,2023-04-03
+CUST-0557,Sandra Lopez,30,Female,50700.0,HR Specialist,Bachelor's,Married,Chicago,Illinois,United States,58.0,2023-05-04
+CUST-0558,Ryan Lewis,26,Male,52100.0,Software Engineer,Bachelor's,Single,Denver,Colorado,United States,59.0,2023-03-06
+CUST-0559,Charles Wilson,30,Male,53100.0,Marketing Manager,Bachelor's,Married,Phoenix,Arizona,United States,58.0,2025-05-10
+CUST-0560,Nancy Lewis,42,Female,108500.0,Medical Specialist,PhD,Divorced,Seattle,Washington,United States,87.0,2025-02-12
+CUST-0561,Matthew Williams,35,Male,58200.0,Nurse Aide,Associate Degree,Married,Phoenix,Arizona,United States,20.0,2024-12-13
+CUST-0562,Linda Garcia,22,Female,33000.0,Teacher,Bachelor's,Single,San Francisco,California,United States,100.0,2025-12-19
+CUST-0563,William White,31,Male,50900.0,Marketing Manager,Bachelor's,Married,New York,New York,United States,56.0,2023-02-16
+CUST-0564,Charles Anderson,32,Male,47900.0,HR Specialist,Bachelor's,Married,Miami,Florida,United States,70.0,2025-05-18
+CUST-0565,Emily Gonzalez,41,Female,50400.0,Administrative Assistant,Associate Degree,Divorced,San Diego,California,United States,79.0,2025-08-01
+CUST-0566,Daniel Jones,30,Male,23100.0,Driver,High School,Married,San Antonio,Texas,United States,79.0,2023-08-20
+CUST-0567,John Sanchez,30,Male,23600.0,Customer Service,High School,Divorced,Indianapolis,Indiana,United States,63.0,2023-02-02
+CUST-0568,Jessica Miller,48,Female,99900.0,Software Engineer,Bachelor's,Divorced,Houston,Texas,United States,45.0,2023-03-10
+CUST-0569,Margaret Martin,43,Female,49300.0,Technician,Associate Degree,Widowed,San Diego,California,United States,74.0,2023-04-01
+CUST-0570,Matthew Anderson,18,Male,24000.0,Food Service worker,High School,Single,Miami,Florida,United States,72.0,2024-03-20
+CUST-0571,Deborah Ramirez,41,Female,41400.0,Technician,Associate Degree,Single,Phoenix,Arizona,United States,49.0,2025-10-28
+CUST-0572,Charles Davis,39,Male,74000.0,Sales Manager,Bachelor's,Single,Atlanta,Georgia,United States,7.0,2024-10-15
+CUST-0573,Donna Martin,47,Female,126400.0,Research Analyst,Master's,Divorced,Austin,Texas,United States,89.0,2024-04-30
+CUST-0574,Karen Lewis,20,Female,24600.0,Food Service worker,High School,Single,Boston,Massachusetts,United States,100.0,2024-03-28
+CUST-0575,Sandra Martinez,54,Female,85000.0,Product Manager,Master's,Married,Los Angeles,California,United States,35.0,2023-12-25
+CUST-0576,Kenneth Perez,52,Male,91400.0,Financial Analyst,Bachelor's,Single,Miami,Florida,United States,48.0,2025-10-12
+CUST-0577,Patricia Lopez,20,Female,27300.0,Graphic Designer,Associate Degree,Single,Boston,Massachusetts,United States,76.0,2024-10-14
+CUST-0578,Brian Wilson,39,Male,42000.0,Construction Worker,High School,Single,Phoenix,Arizona,United States,53.0,2024-09-06
+CUST-0579,Betty Garcia,44,Female,129400.0,School Principal,Master's,Married,Denver,Colorado,United States,86.0,2024-05-08
+CUST-0580,Jason Davis,36,Male,68700.0,Accountant,Bachelor's,Married,Phoenix,Arizona,United States,53.0,2025-08-06
+CUST-0581,Ryan Johnson,63,Male,117200.0,Executive Director,PhD,Single,Indianapolis,Indiana,United States,64.0,2025-05-03
+CUST-0582,Emily Taylor,32,Female,37500.0,Food Service worker,High School,Single,San Francisco,California,United States,41.0,2024-05-12
+CUST-0583,Sarah Miller,28,Female,61900.0,Senior Researcher,PhD,Single,Chicago,Illinois,United States,57.0,2025-07-10
+CUST-0584,Sharon Lopez,44,Female,84200.0,Software Engineer,Bachelor's,Married,Miami,Florida,United States,31.0,2024-01-26
+CUST-0585,John Rodriguez,40,Male,92400.0,Management Consultant,Master's,Married,Nashville,Tennessee,United States,71.0,2023-03-22
+CUST-0586,Sharon Williams,22,Female,34400.0,Marketing Manager,Bachelor's,Single,Atlanta,Georgia,United States,35.0,2024-03-20
+CUST-0587,Donald Miller,37,Male,83600.0,Product Manager,Master's,Married,San Jose,California,United States,69.0,2023-02-01
+CUST-0588,Susan Robinson,31,Female,21000.0,Food Service worker,High School,Married,Houston,Texas,United States,66.0,2025-09-07
+CUST-0589,Ryan Davis,43,Male,82700.0,HR Specialist,Bachelor's,Divorced,Nashville,Tennessee,United States,37.0,2024-02-23
+CUST-0590,Betty Robinson,20,Female,25200.0,Food Service worker,High School,Single,Miami,Florida,United States,74.0,2024-10-20
+CUST-0591,Deborah Martinez,37,Female,,,High School,,Seattle,Washington,United States,,2025-12-28
+CUST-0592,Carol Lopez,22,Female,37600.0,Accountant,Bachelor's,Single,Dallas,Texas,United States,67.0,2025-01-06
+CUST-0593,Steven Lewis,31,Male,47600.0,Financial Analyst,Bachelor's,Single,Seattle,Washington,United States,55.0,2023-07-21
+CUST-0594,Ronald White,40,Male,122000.0,Management Consultant,Master's,Married,Austin,Texas,United States,59.0,2024-02-21
+CUST-0595,Nancy Hernandez,53,Female,46500.0,Graphic Designer,Associate Degree,Divorced,Los Angeles,California,United States,52.0,2024-03-29
+CUST-0596,Melissa Jones,44,Female,99600.0,Senior Engineer,Master's,Married,Dallas,Texas,United States,62.0,2025-05-05
+CUST-0597,Karen Jones,29,Female,62000.0,Marketing Manager,Bachelor's,Married,Austin,Texas,United States,97.0,2024-04-16
+CUST-0598,Matthew Jackson,55,Male,94800.0,Data Scientist,Master's,Married,Denver,Colorado,United States,54.0,2024-11-22
+CUST-0599,Sarah Harris,33,Female,39100.0,Graphic Designer,Associate Degree,Married,Denver,Colorado,United States,78.0,2025-08-01
+CUST-0600,Barbara White,36,Female,63900.0,Sales Manager,Bachelor's,Married,Jacksonville,Florida,United States,58.0,2023-12-13
+CUST-0601,Elizabeth White,40,Female,86800.0,School Principal,Master's,Married,Denver,Colorado,United States,60.0,2024-01-12
+CUST-0602,Laura Lewis,46,Non-binary,31400.0,Freelancer,High School,Married,Los Angeles,California,United States,76.0,2025-12-09
+CUST-0603,Patricia Clark,20,Female,29100.0,Technician,Associate Degree,Single,Los Angeles,California,United States,86.0,2023-01-14
+CUST-0604,Anthony Jones,30,Male,47000.0,Administrative Assistant,Associate Degree,Married,Chicago,Illinois,United States,33.0,2023-11-06
+CUST-0605,James Miller,50,Male,69200.0,Teacher,Bachelor's,Married,Seattle,Washington,United States,76.0,2025-02-03
+CUST-0606,John Martin,47,Male,102100.0,Research Analyst,Master's,Divorced,Nashville,Tennessee,United States,61.0,2025-09-16
+CUST-0607,Kevin Thomas,18,Male,21100.0,Retail Associate,High School,Single,New York,New York,United States,97.0,2025-12-25
+CUST-0608,Paul Wilson,41,Male,95900.0,Senior Engineer,Master's,Married,New York,New York,United States,51.0,2025-12-20
+CUST-0609,Kimberly Rodriguez,49,Non-binary,100700.0,Teacher,Bachelor's,Married,San Jose,California,United States,51.0,2023-02-05
+CUST-0610,Steven Clark,36,Male,82400.0,HR Specialist,Bachelor's,Married,Indianapolis,Indiana,United States,42.0,2024-01-03
+CUST-0611,Michael Robinson,32,Male,51100.0,Technician,Associate Degree,Single,Boston,Massachusetts,United States,38.0,2023-11-01
+CUST-0612,Joseph Miller,20,Male,26600.0,Nurse Aide,Associate Degree,Single,Boston,Massachusetts,United States,72.0,2024-05-31
+CUST-0613,Rebecca Lopez,48,Female,45500.0,Sales Representative,Associate Degree,Married,San Francisco,California,United States,56.0,2023-06-11
+CUST-0614,Daniel Gonzalez,21,Male,21200.0,Graphic Designer,Associate Degree,Single,Atlanta,Georgia,United States,51.0,2024-05-13
+CUST-0615,Brian Davis,26,Male,36500.0,Accountant,Bachelor's,Married,Chicago,Illinois,United States,87.0,2023-03-06
+CUST-0616,Jennifer Gonzalez,30,Female,61700.0,Management Consultant,Master's,Married,San Francisco,California,United States,40.0,2025-09-01
+CUST-0617,Patricia Lee,52,Female,84700.0,Senior Engineer,Master's,Married,Philadelphia,Pennsylvania,United States,59.0,2023-06-19
+CUST-0618,Ashley Ramirez,23,Female,52500.0,Financial Analyst,Bachelor's,Single,Austin,Texas,United States,83.0,2023-07-15
+CUST-0619,Jeffrey Taylor,56,Male,114100.0,Professor,PhD,Divorced,San Diego,California,United States,94.0,2024-03-08
+CUST-0620,Jeffrey Ramirez,22,Male,42500.0,HR Specialist,Bachelor's,Single,Atlanta,Georgia,United States,41.0,2025-08-31
+CUST-0621,Sarah Johnson,36,Female,50100.0,Technician,Associate Degree,Married,Dallas,Texas,United States,58.0,2023-03-09
+CUST-0622,Barbara Robinson,20,Female,17300.0,Driver,High School,Single,New York,New York,United States,67.0,2024-02-29
+CUST-0623,Donna Jones,39,Female,40800.0,Customer Service,High School,Single,San Francisco,California,United States,58.0,2023-06-07
+CUST-0624,Karen Garcia,46,Female,71100.0,Teacher,Bachelor's,Married,San Diego,California,United States,78.0,2025-03-07
+CUST-0625,Amanda Lewis,22,Female,32400.0,Nurse Aide,Associate Degree,Single,Austin,Texas,United States,89.0,2025-02-25
+CUST-0626,Edward White,32,Male,22200.0,Food Service worker,High School,Married,Chicago,Illinois,United States,45.0,2025-10-22
+CUST-0627,Melissa Lopez,47,Female,80200.0,Software Engineer,Bachelor's,Married,Houston,Texas,United States,51.0,2025-06-14
+CUST-0628,Joseph Clark,19,Male,16400.0,Retail Associate,High School,Single,Austin,Texas,United States,100.0,2025-03-23
+CUST-0629,Edward Hernandez,40,Male,76700.0,Software Engineer,Bachelor's,Married,Dallas,Texas,United States,66.0,2025-07-11
+CUST-0630,Donald Davis,18,Male,19100.0,Driver,High School,Married,Miami,Florida,United States,93.0,2025-02-07
+CUST-0631,Anthony Garcia,40,Male,94200.0,HR Specialist,Bachelor's,Married,Atlanta,Georgia,United States,24.0,2025-02-17
+CUST-0632,Jennifer Harris,42,Female,56400.0,Teacher,Bachelor's,Married,San Jose,California,United States,54.0,2024-05-19
+CUST-0633,Brian Williams,47,Male,41000.0,Technician,Associate Degree,Married,Dallas,Texas,United States,73.0,2023-11-12
+CUST-0634,Betty Thompson,45,Female,64200.0,Sales Manager,Bachelor's,Married,Phoenix,Arizona,United States,81.0,2025-03-08
+CUST-0635,Christopher Lopez,44,Male,99500.0,Senior Engineer,Master's,Single,Chicago,Illinois,United States,61.0,2023-01-11
+CUST-0636,Karen Anderson,31,Female,55000.0,Product Manager,Master's,Single,Dallas,Texas,United States,72.0,2023-07-29
+CUST-0637,Elizabeth Williams,42,Female,78800.0,Data Scientist,Master's,Married,Indianapolis,Indiana,United States,60.0,2025-07-08
+CUST-0638,Emily Moore,22,Female,31500.0,Teacher,Bachelor's,Single,Indianapolis,Indiana,United States,100.0,2023-07-31
+CUST-0639,James Williams,44,Male,50900.0,Driver,High School,Divorced,Miami,Florida,United States,14.0,2023-07-10
+CUST-0640,Michelle Martin,28,Female,70600.0,Product Manager,Master's,Married,San Francisco,California,United States,53.0,2023-01-26
+CUST-0641,Karen Wilson,42,Female,82500.0,Financial Analyst,Bachelor's,Single,Chicago,Illinois,United States,37.0,2024-05-12
+CUST-0642,Donna Taylor,44,Female,91200.0,Marketing Manager,Bachelor's,Married,San Francisco,California,United States,57.0,2023-12-14
+CUST-0643,Elizabeth Rodriguez,56,Female,43900.0,Sales Representative,Associate Degree,Divorced,Dallas,Texas,United States,36.0,2025-10-06
+CUST-0644,William Williams,47,Male,141700.0,Principal Scientist,PhD,Married,Indianapolis,Indiana,United States,52.0,2024-07-19
+CUST-0645,Anthony Martinez,31,Male,24300.0,Construction Worker,High School,Married,Chicago,Illinois,United States,46.0,2025-01-09
+CUST-0646,Sarah Davis,41,Female,87400.0,Research Analyst,Master's,Married,Denver,Colorado,United States,43.0,2024-02-05
+CUST-0647,Mark Brown,57,Male,81300.0,Marketing Manager,Bachelor's,Married,San Jose,California,United States,60.0,2023-01-14
+CUST-0648,Matthew Hernandez,39,Male,64400.0,Nurse Aide,Associate Degree,Single,San Francisco,California,United States,78.0,2024-11-05
+CUST-0649,Mark Hernandez,25,Male,38500.0,Financial Analyst,Bachelor's,Married,Nashville,Tennessee,United States,96.0,2023-10-06
+CUST-0650,Karen Hernandez,46,Female,63900.0,Teacher,Bachelor's,Married,San Antonio,Texas,United States,49.0,2025-09-08
+CUST-0651,Lisa Garcia,42,Female,134100.0,Medical Specialist,PhD,Married,Austin,Texas,United States,64.0,2024-08-19
+CUST-0652,George Thompson,24,Male,49900.0,HR Specialist,Bachelor's,Single,Denver,Colorado,United States,44.0,2024-05-11
+CUST-0653,Christopher Gonzalez,29,Male,39200.0,Accountant,Bachelor's,Married,San Francisco,California,United States,100.0,2025-01-17
+CUST-0654,Linda Robinson,46,Female,105300.0,School Principal,Master's,Married,San Antonio,Texas,United States,68.0,2024-01-04
+CUST-0655,Amanda Harris,22,Female,38400.0,Teacher,Bachelor's,Single,New York,New York,United States,62.0,2025-08-03
+CUST-0656,Brian Miller,63,Male,66300.0,Financial Analyst,Bachelor's,Widowed,San Jose,California,United States,57.0,2023-05-22
+CUST-0657,Timothy Ramirez,33,Male,102400.0,Management Consultant,Master's,Married,Denver,Colorado,United States,68.0,2023-10-13
+CUST-0658,Kenneth Martinez,33,Male,46300.0,Administrative Assistant,Associate Degree,Married,Dallas,Texas,United States,50.0,2023-11-12
+CUST-0659,Brian Wilson,47,Male,81300.0,Management Consultant,Master's,Divorced,Chicago,Illinois,United States,74.0,2025-07-08
+CUST-0660,Joshua Thomas,43,Male,100000.0,Teacher,Bachelor's,Married,San Francisco,California,United States,60.0,2025-12-30
+CUST-0661,Steven Robinson,46,Male,133200.0,Research Analyst,Master's,Married,Indianapolis,Indiana,United States,29.0,2023-03-17
+CUST-0662,Stephanie Lopez,29,Female,56600.0,HR Specialist,Bachelor's,Married,Miami,Florida,United States,63.0,2023-06-24
+CUST-0663,Michael Harris,38,Male,30400.0,Food Service worker,High School,Single,Jacksonville,Florida,United States,63.0,2023-12-07
+CUST-0664,Kenneth Martin,34,Male,29700.0,Retail Associate,High School,Married,Atlanta,Georgia,United States,66.0,2025-03-29
+CUST-0665,Deborah Hernandez,43,Female,84300.0,Sales Manager,Bachelor's,Married,Indianapolis,Indiana,United States,68.0,2023-08-05
+CUST-0666,James Brown,70,Male,76700.0,Senior Researcher,PhD,Married,San Diego,California,United States,53.0,2025-11-11
+CUST-0667,Melissa Taylor,35,Female,47700.0,Nurse Aide,Associate Degree,Married,Atlanta,Georgia,United States,42.0,2024-03-28
+CUST-0668,Mark Lopez,36,Male,57500.0,Financial Analyst,Bachelor's,Single,Seattle,Washington,United States,39.0,2025-10-21
+CUST-0669,William Lopez,36,Male,69400.0,Software Engineer,Bachelor's,Married,Denver,Colorado,United States,43.0,2023-08-03
+CUST-0670,Charles Wilson,42,Male,77900.0,Senior Engineer,Master's,Single,Houston,Texas,United States,34.0,2023-10-18
+CUST-0671,Nancy Martinez,39,Female,55900.0,Accountant,Bachelor's,Divorced,Seattle,Washington,United States,67.0,2024-02-28
+CUST-0672,Steven Thomas,31,Male,21200.0,Driver,High School,Married,Denver,Colorado,United States,39.0,2023-07-19
+CUST-0673,Margaret White,36,Female,72100.0,Research Analyst,Master's,Single,Seattle,Washington,United States,48.0,2024-10-15
+CUST-0674,Robert Martinez,29,Male,57800.0,Software Engineer,Bachelor's,Divorced,Houston,Texas,United States,50.0,2023-02-16
+CUST-0675,Sharon Hernandez,39,Female,26600.0,Customer Service,High School,Single,Houston,Texas,United States,28.0,2023-12-03
+CUST-0676,Cynthia White,34,Female,47900.0,Marketing Manager,Bachelor's,Married,Boston,Massachusetts,United States,12.0,2023-12-24
+CUST-0677,Paul Garcia,50,Male,53000.0,Sales Representative,Associate Degree,Married,Miami,Florida,United States,61.0,2025-05-23
+CUST-0678,Mark Davis,34,Male,33300.0,Construction Worker,High School,Married,Philadelphia,Pennsylvania,United States,51.0,2024-01-17
+CUST-0679,Kenneth Perez,39,Male,114300.0,Management Consultant,Master's,Single,San Francisco,California,United States,61.0,2023-03-01
+CUST-0680,Emily Martin,34,Non-binary,43000.0,Administrative Assistant,Associate Degree,Single,Seattle,Washington,United States,52.0,2025-05-29
+CUST-0681,Matthew Smith,53,Male,153000.0,Principal Scientist,PhD,Married,San Antonio,Texas,United States,58.0,2024-07-24
+CUST-0682,Edward Thompson,43,Male,59800.0,Sales Manager,Bachelor's,Divorced,Chicago,Illinois,United States,59.0,2023-07-28
+CUST-0683,Stephanie Ramirez,42,Female,39300.0,Freelancer,High School,Married,Philadelphia,Pennsylvania,United States,26.0,2025-01-19
+CUST-0684,Kenneth Miller,20,Non-binary,16200.0,Construction Worker,High School,Single,Houston,Texas,United States,100.0,2024-06-21
+CUST-0685,Amanda Ramirez,35,Female,88200.0,Management Consultant,Master's,Married,Boston,Massachusetts,United States,34.0,2024-10-03
+CUST-0686,Joshua Gonzalez,55,Male,76600.0,Teacher,Bachelor's,Married,San Francisco,California,United States,79.0,2023-08-22
+CUST-0687,Nancy Lopez,46,Female,74800.0,Sales Manager,Bachelor's,Single,Seattle,Washington,United States,39.0,2023-12-20
+CUST-0688,Rebecca Perez,48,Female,95800.0,HR Specialist,Bachelor's,Married,San Jose,California,United States,35.0,2023-06-23
+CUST-0689,Amanda Jones,24,Female,39100.0,Accountant,Bachelor's,Single,Houston,Texas,United States,77.0,2024-05-03
+CUST-0690,Karen Brown,22,Female,29800.0,Marketing Manager,Bachelor's,Single,Jacksonville,Florida,United States,77.0,2023-10-17
+CUST-0691,Kimberly Gonzalez,40,Female,107400.0,Management Consultant,Master's,Single,Nashville,Tennessee,United States,47.0,2023-10-10
+CUST-0692,Donna Gonzalez,49,Female,59500.0,Financial Analyst,Bachelor's,Married,Philadelphia,Pennsylvania,United States,52.0,2025-09-23
+CUST-0693,Carol Moore,40,Female,73600.0,HR Specialist,Bachelor's,Divorced,Philadelphia,Pennsylvania,United States,65.0,2023-12-08
+CUST-0694,Ashley Martinez,28,Female,53200.0,Data Scientist,Master's,Single,Philadelphia,Pennsylvania,United States,74.0,2024-10-06
+CUST-0695,Timothy Anderson,63,Male,67700.0,Teacher,Bachelor's,Married,Los Angeles,California,United States,59.0,2025-01-05
+CUST-0696,James Thomas,30,Male,23900.0,Food Service worker,High School,Single,San Antonio,Texas,United States,40.0,2025-02-25
+CUST-0697,Paul Taylor,53,Male,75800.0,Research Analyst,Master's,Divorced,Denver,Colorado,United States,61.0,2025-04-17
+CUST-0698,Kevin Thomas,67,Male,75400.0,Management Consultant,Master's,Divorced,Seattle,Washington,United States,17.0,2025-09-27
+CUST-0699,Barbara Williams,38,Female,92600.0,Executive Director,PhD,Married,New York,New York,United States,67.0,2024-03-27
+CUST-0700,Charles Johnson,32,Male,96000.0,Product Manager,Master's,Single,San Diego,California,United States,41.0,2024-08-14
+CUST-0701,Barbara Harris,47,Female,73100.0,Financial Analyst,Bachelor's,Married,Atlanta,Georgia,United States,40.0,2025-10-11
+CUST-0702,Paul Taylor,34,Male,40500.0,Technician,Associate Degree,Divorced,Atlanta,Georgia,United States,53.0,2023-08-22
+CUST-0703,Sarah Harris,31,Female,86100.0,School Principal,Master's,Married,Jacksonville,Florida,United States,47.0,2023-03-27
+CUST-0704,Deborah White,20,Female,30700.0,Graphic Designer,Associate Degree,Single,Miami,Florida,United States,78.0,2024-03-23
+CUST-0705,Sandra Brown,20,Female,32900.0,Administrative Assistant,Associate Degree,Single,San Jose,California,United States,68.0,2023-03-08
+CUST-0706,Margaret Rodriguez,43,Female,65400.0,Accountant,Bachelor's,Divorced,Chicago,Illinois,United States,56.0,2025-06-18
+CUST-0707,Sharon Brown,32,Female,47300.0,Sales Manager,Bachelor's,Married,San Diego,California,United States,49.0,2024-03-05
+CUST-0708,Ronald White,41,Male,93900.0,Teacher,Bachelor's,Married,Jacksonville,Florida,United States,55.0,2025-05-26
+CUST-0709,Barbara Martin,46,Female,117800.0,Data Scientist,Master's,Divorced,San Antonio,Texas,United States,54.0,2024-02-28
+CUST-0710,Ronald Johnson,39,Male,67200.0,Teacher,Bachelor's,Single,Jacksonville,Florida,United States,85.0,2025-12-26
+CUST-0711,Sarah Martin,55,Female,120000.0,School Principal,Master's,Married,Philadelphia,Pennsylvania,United States,48.0,2024-10-24
+CUST-0712,Dorothy Martinez,50,Female,70000.0,Accountant,Bachelor's,Married,Atlanta,Georgia,United States,65.0,2024-07-01
+CUST-0713,Sharon Taylor,34,Female,54700.0,Technician,Associate Degree,Married,Phoenix,Arizona,United States,49.0,2025-04-22
+CUST-0714,Ryan Johnson,35,Male,53100.0,Sales Representative,Associate Degree,Single,Phoenix,Arizona,United States,70.0,2023-09-29
+CUST-0715,Jessica Jones,53,Female,89400.0,HR Specialist,Bachelor's,Divorced,Austin,Texas,United States,49.0,2024-05-21
+CUST-0716,Edward Clark,55,Male,123900.0,Research Analyst,Master's,Married,San Francisco,California,United States,82.0,2025-09-29
+CUST-0717,Elizabeth Jackson,39,Female,46800.0,Customer Service,High School,Single,Dallas,Texas,United States,48.0,2025-04-28
+CUST-0718,Betty Anderson,27,Female,40500.0,Software Engineer,Bachelor's,Divorced,Chicago,Illinois,United States,57.0,2025-04-05
+CUST-0719,Kimberly White,43,Female,73300.0,Accountant,Bachelor's,Married,Jacksonville,Florida,United States,52.0,2025-07-20
+CUST-0720,Donald Hernandez,50,Male,81900.0,Teacher,Bachelor's,Married,New York,New York,United States,49.0,2023-07-10
+CUST-0721,George Anderson,46,Male,145600.0,Senior Researcher,PhD,Married,Chicago,Illinois,United States,65.0,2025-12-30
+CUST-0722,Matthew Miller,30,Male,60100.0,Financial Analyst,Bachelor's,Married,San Antonio,Texas,United States,60.0,2025-10-10
+CUST-0723,Thomas Hernandez,48,Male,73500.0,Sales Manager,Bachelor's,Married,San Jose,California,United States,39.0,2024-11-22
+CUST-0724,Emily Jackson,55,Female,98300.0,Principal Scientist,PhD,Married,Atlanta,Georgia,United States,50.0,2025-09-20
+CUST-0725,Ronald Hernandez,29,Male,39400.0,HR Specialist,Bachelor's,Single,Los Angeles,California,United States,85.0,2023-04-05
+CUST-0726,Linda Lee,31,Female,69600.0,Management Consultant,Master's,Married,New York,New York,United States,49.0,2023-09-12
+CUST-0727,Ryan Ramirez,30,Male,71000.0,Marketing Manager,Bachelor's,Single,Seattle,Washington,United States,56.0,2025-07-23
+CUST-0728,James Wilson,42,Male,37600.0,Food Service worker,High School,Married,Phoenix,Arizona,United States,53.0,2024-09-10
+CUST-0729,Barbara Ramirez,41,Female,99600.0,Accountant,Bachelor's,Married,Chicago,Illinois,United States,51.0,2025-01-08
+CUST-0730,Sarah Williams,36,Female,37400.0,Sales Representative,Associate Degree,Married,Philadelphia,Pennsylvania,United States,60.0,2023-04-17
+CUST-0731,Betty Lee,45,Female,96400.0,Accountant,Bachelor's,Married,San Diego,California,United States,43.0,2025-05-29
+CUST-0732,Kenneth Williams,28,Male,40400.0,HR Specialist,Bachelor's,Single,Houston,Texas,United States,58.0,2023-01-03
+CUST-0733,Susan Thomas,20,Female,,,Associate Degree,,Phoenix,Arizona,United States,,2024-04-08
+CUST-0734,Kimberly Perez,36,Female,62900.0,Financial Analyst,Bachelor's,Single,New York,New York,United States,47.0,2023-01-17
+CUST-0735,Brian Hernandez,45,Male,80100.0,Senior Engineer,Master's,Single,Indianapolis,Indiana,United States,38.0,2023-09-28
+CUST-0736,Ashley Williams,35,Female,59400.0,Administrative Assistant,Associate Degree,Single,San Francisco,California,United States,71.0,2023-07-02
+CUST-0737,George Sanchez,44,Male,106100.0,Senior Engineer,Master's,Single,Houston,Texas,United States,63.0,2024-10-03
+CUST-0738,Nancy Lewis,40,Female,88200.0,Product Manager,Master's,Married,Phoenix,Arizona,United States,55.0,2025-02-22
+CUST-0739,Edward Clark,23,Male,33200.0,Sales Manager,Bachelor's,Single,Phoenix,Arizona,United States,80.0,2023-10-20
+CUST-0740,Robert Taylor,45,Male,,,Bachelor's,,New York,New York,United States,,2023-12-03
+CUST-0741,Margaret Lopez,18,Female,17600.0,Customer Service,High School,Single,San Antonio,Texas,United States,51.0,2023-11-07
+CUST-0742,Cynthia Wilson,44,Female,128000.0,Executive Director,PhD,Married,Seattle,Washington,United States,65.0,2024-03-20
+CUST-0743,Jennifer Lewis,26,Female,19400.0,Retail Associate,High School,Divorced,Phoenix,Arizona,United States,82.0,2023-09-10
+CUST-0744,Donna White,23,Female,51200.0,Financial Analyst,Bachelor's,Single,Jacksonville,Florida,United States,77.0,2025-05-29
+CUST-0745,Lisa Sanchez,55,Female,92200.0,Data Scientist,Master's,Single,San Diego,California,United States,59.0,2024-07-21
+CUST-0746,Kenneth Williams,26,Male,49900.0,Marketing Manager,Bachelor's,Married,Miami,Florida,United States,64.0,2024-08-06
+CUST-0747,Edward Thompson,23,Male,21800.0,Retail Associate,High School,Single,San Jose,California,United States,67.0,2024-02-25
+CUST-0748,Kimberly Martin,51,Female,79700.0,Teacher,Bachelor's,Married,San Antonio,Texas,United States,45.0,2025-03-13
+CUST-0749,Karen Lee,48,Female,62900.0,Technician,Associate Degree,Single,San Diego,California,United States,35.0,2025-10-10
+CUST-0750,Matthew Brown,18,Male,15300.0,Food Service worker,High School,Single,Denver,Colorado,United States,86.0,2023-05-26
+CUST-0751,Steven Lewis,33,Male,39100.0,Technician,Associate Degree,Single,Jacksonville,Florida,United States,56.0,2024-10-10
+CUST-0752,Elizabeth Gonzalez,37,Female,51400.0,Nurse Aide,Associate Degree,Married,Indianapolis,Indiana,United States,76.0,2025-01-18
+CUST-0753,Emily Perez,21,Female,25700.0,Administrative Assistant,Associate Degree,Single,Denver,Colorado,United States,55.0,2023-05-30
+CUST-0754,Mary Jackson,49,Female,70500.0,Software Engineer,Bachelor's,Single,New York,New York,United States,55.0,2024-06-20
+CUST-0755,Richard Johnson,37,Male,45300.0,Technician,Associate Degree,Married,San Francisco,California,United States,54.0,2025-11-03
+CUST-0756,Karen Lee,22,Female,42600.0,HR Specialist,Bachelor's,Married,Boston,Massachusetts,United States,67.0,2025-04-30
+CUST-0757,Sandra Thompson,33,Female,76500.0,Management Consultant,Master's,Married,Chicago,Illinois,United States,23.0,2023-11-09
+CUST-0758,Sarah Williams,57,Female,117800.0,Product Manager,Master's,Divorced,Chicago,Illinois,United States,77.0,2025-11-13
+CUST-0759,Ryan Miller,46,Male,45900.0,Food Service worker,High School,Married,Miami,Florida,United States,37.0,2024-10-31
+CUST-0760,Matthew Jackson,45,Male,67400.0,HR Specialist,Bachelor's,Married,Chicago,Illinois,United States,40.0,2024-09-27
+CUST-0761,Brian Wilson,22,Male,46000.0,HR Specialist,Bachelor's,Married,San Diego,California,United States,68.0,2023-04-29
+CUST-0762,Jessica Williams,49,Female,91500.0,Financial Analyst,Bachelor's,Married,Houston,Texas,United States,51.0,2025-07-17
+CUST-0763,Joshua Martin,34,Male,48500.0,Software Engineer,Bachelor's,Single,San Jose,California,United States,46.0,2023-12-26
+CUST-0764,Joseph Smith,44,Non-binary,44700.0,Administrative Assistant,Associate Degree,Married,New York,New York,United States,58.0,2023-12-02
+CUST-0765,Ashley Lopez,48,Female,85300.0,Teacher,Bachelor's,Divorced,Boston,Massachusetts,United States,63.0,2024-06-14
+CUST-0766,David Lopez,33,Male,67000.0,Marketing Manager,Bachelor's,Married,Dallas,Texas,United States,40.0,2023-08-30
+CUST-0767,Edward Lewis,33,Male,48500.0,Software Engineer,Bachelor's,Married,Austin,Texas,United States,65.0,2025-05-29
+CUST-0768,Sarah Taylor,38,Female,107800.0,Senior Engineer,Master's,Single,Dallas,Texas,United States,47.0,2023-06-07
+CUST-0769,Ashley Anderson,31,Female,52300.0,Teacher,Bachelor's,Single,Jacksonville,Florida,United States,42.0,2023-04-24
+CUST-0770,Ashley Ramirez,33,Female,93400.0,School Principal,Master's,Divorced,Philadelphia,Pennsylvania,United States,80.0,2025-01-23
+CUST-0771,Barbara Rodriguez,30,Female,56400.0,Sales Manager,Bachelor's,Single,Houston,Texas,United States,57.0,2023-08-25
+CUST-0772,Jessica White,33,Female,80500.0,Teacher,Bachelor's,Married,New York,New York,United States,35.0,2023-04-01
+CUST-0773,Sharon Ramirez,47,Female,117200.0,Senior Engineer,Master's,Married,San Diego,California,United States,88.0,2023-04-05
+CUST-0774,Ashley Lopez,75,Female,41400.0,Financial Analyst,Bachelor's,Married,Phoenix,Arizona,United States,23.0,2024-01-02
+CUST-0775,Ryan Ramirez,63,Male,72400.0,Senior Engineer,Master's,Married,Miami,Florida,United States,28.0,2025-05-08
+CUST-0776,Jessica Hernandez,22,Female,30100.0,Marketing Manager,Bachelor's,Single,Indianapolis,Indiana,United States,78.0,2024-10-17
+CUST-0777,Thomas Clark,57,Male,57400.0,Software Engineer,Bachelor's,Married,Atlanta,Georgia,United States,57.0,2025-02-02
+CUST-0778,Joseph Taylor,22,Non-binary,39300.0,HR Specialist,Bachelor's,Single,Los Angeles,California,United States,86.0,2024-01-03
+CUST-0779,Joseph Sanchez,25,Male,20200.0,Freelancer,High School,Single,Los Angeles,California,United States,87.0,2025-04-01
+CUST-0780,Jennifer Lewis,20,Female,15000.0,Construction Worker,High School,Single,San Jose,California,United States,80.0,2024-09-28
+CUST-0781,Lisa Williams,29,Female,22300.0,Freelancer,High School,Married,Seattle,Washington,United States,69.0,2023-01-17
+CUST-0782,Daniel Miller,51,Male,36100.0,Driver,High School,Married,Atlanta,Georgia,United States,38.0,2024-09-14
+CUST-0783,George Martin,22,Male,25500.0,Food Service worker,High School,Single,Seattle,Washington,United States,74.0,2025-01-24
+CUST-0784,Jessica Thomas,59,Non-binary,101200.0,Data Scientist,Master's,Married,Miami,Florida,United States,79.0,2024-05-17
+CUST-0785,William Smith,28,Male,61100.0,Financial Analyst,Bachelor's,Single,New York,New York,United States,84.0,2024-04-22
+CUST-0786,Paul Lopez,40,Male,65700.0,HR Specialist,Bachelor's,Married,New York,New York,United States,63.0,2024-11-17
+CUST-0787,James Harris,49,Male,77400.0,Research Analyst,Master's,Single,San Francisco,California,United States,94.0,2024-09-21
+CUST-0788,Linda Miller,29,Female,65300.0,Teacher,Bachelor's,Married,San Diego,California,United States,72.0,2025-05-09
+CUST-0789,Ashley Johnson,44,Female,,,High School,,Dallas,Texas,United States,,2023-07-10
+CUST-0790,Patricia Robinson,31,Female,63200.0,Data Scientist,Master's,Single,Boston,Massachusetts,United States,56.0,2025-04-25
+CUST-0791,Dorothy Lewis,28,Female,73700.0,Product Manager,Master's,Single,Seattle,Washington,United States,85.0,2023-06-23
+CUST-0792,Andrew Brown,29,Male,35600.0,Nurse Aide,Associate Degree,Single,Phoenix,Arizona,United States,79.0,2025-03-18
+CUST-0793,Robert Jackson,44,Male,157400.0,Executive Director,PhD,Married,Los Angeles,California,United States,62.0,2025-06-09
+CUST-0794,Kevin Jones,53,Male,61000.0,Marketing Manager,Bachelor's,Divorced,San Jose,California,United States,48.0,2024-06-18
+CUST-0795,Sharon Hernandez,54,Female,128900.0,Management Consultant,Master's,Single,Austin,Texas,United States,61.0,2024-10-13
+CUST-0796,Margaret Rodriguez,29,Female,59700.0,Data Scientist,Master's,Divorced,Chicago,Illinois,United States,91.0,2024-02-20
+CUST-0797,William Harris,45,Male,60900.0,Sales Manager,Bachelor's,Married,Atlanta,Georgia,United States,43.0,2023-08-12
+CUST-0798,William Brown,48,Male,52700.0,Administrative Assistant,Associate Degree,Divorced,Seattle,Washington,United States,65.0,2025-08-12
+CUST-0799,Lisa Wilson,35,Female,57100.0,Software Engineer,Bachelor's,Divorced,Miami,Florida,United States,55.0,2025-01-03
+CUST-0800,Edward Miller,59,Male,107200.0,Management Consultant,Master's,Married,San Jose,California,United States,44.0,2025-08-06
+CUST-0801,Thomas Ramirez,27,Male,20700.0,Retail Associate,High School,Single,Chicago,Illinois,United States,49.0,2023-11-19
+CUST-0802,Ronald Perez,39,Male,39100.0,Driver,High School,Single,Nashville,Tennessee,United States,63.0,2023-03-24
+CUST-0803,Susan Clark,29,Female,37600.0,Sales Manager,Bachelor's,Married,Austin,Texas,United States,100.0,2023-10-31
+CUST-0804,Jennifer Thompson,36,Female,66900.0,Marketing Manager,Bachelor's,Divorced,Jacksonville,Florida,United States,46.0,2025-03-22
+CUST-0805,Kimberly Johnson,48,Female,129400.0,Research Analyst,Master's,Married,San Jose,California,United States,91.0,2024-06-16
+CUST-0806,Timothy Garcia,42,Male,60100.0,Software Engineer,Bachelor's,Married,San Francisco,California,United States,50.0,2025-07-15
+CUST-0807,Emily White,39,Female,91500.0,Teacher,Bachelor's,Married,San Diego,California,United States,40.0,2023-07-13
+CUST-0808,Mark Brown,34,Male,86700.0,Data Scientist,Master's,Divorced,Houston,Texas,United States,53.0,2023-01-25
+CUST-0809,John Clark,32,Male,48000.0,Sales Manager,Bachelor's,Single,San Diego,California,United States,63.0,2023-09-25
+CUST-0810,Richard Clark,25,Male,48400.0,Management Consultant,Master's,Single,Jacksonville,Florida,United States,67.0,2023-06-22
+CUST-0811,Donna Jackson,37,Female,88100.0,Accountant,Bachelor's,Single,Chicago,Illinois,United States,56.0,2023-02-14
+CUST-0812,Robert Miller,41,Male,63800.0,HR Specialist,Bachelor's,Married,Seattle,Washington,United States,44.0,2023-09-21
+CUST-0813,Robert Lewis,25,Male,21400.0,Driver,High School,Married,Houston,Texas,United States,83.0,2023-03-29
+CUST-0814,Mark Johnson,33,Male,31900.0,Food Service worker,High School,Married,Atlanta,Georgia,United States,63.0,2025-06-06
+CUST-0815,Timothy White,51,Male,102600.0,Financial Analyst,Bachelor's,Divorced,Denver,Colorado,United States,43.0,2023-03-02
+CUST-0816,Betty Perez,40,Female,67000.0,Financial Analyst,Bachelor's,Married,Philadelphia,Pennsylvania,United States,35.0,2024-12-25
+CUST-0817,Richard Robinson,49,Male,111100.0,Principal Scientist,PhD,Single,Dallas,Texas,United States,57.0,2024-07-27
+CUST-0818,Mark Lewis,27,Male,40600.0,Marketing Manager,Bachelor's,Single,Los Angeles,California,United States,53.0,2024-05-18
+CUST-0819,Carol Martinez,50,Female,76600.0,Management Consultant,Master's,Divorced,Indianapolis,Indiana,United States,24.0,2025-09-08
+CUST-0820,Patricia Williams,42,Female,88900.0,Product Manager,Master's,Single,San Francisco,California,United States,60.0,2023-10-09
+CUST-0821,Anthony Miller,41,Male,73700.0,HR Specialist,Bachelor's,Married,Boston,Massachusetts,United States,24.0,2024-05-25
+CUST-0822,Kenneth Sanchez,47,Male,116900.0,Executive Director,PhD,Married,New York,New York,United States,84.0,2025-02-22
+CUST-0823,Stephanie Thompson,41,Female,72100.0,Accountant,Bachelor's,Married,Denver,Colorado,United States,52.0,2025-09-19
+CUST-0824,Nancy Robinson,20,Female,32900.0,Nurse Aide,Associate Degree,Single,Boston,Massachusetts,United States,60.0,2024-10-20
+CUST-0825,Betty Rodriguez,24,Female,45500.0,Data Scientist,Master's,Single,New York,New York,United States,83.0,2024-10-15
+CUST-0826,Joshua Davis,39,Male,95400.0,Software Engineer,Bachelor's,Married,Dallas,Texas,United States,84.0,2023-04-30
+CUST-0827,Stephanie Thomas,44,Female,110400.0,School Principal,Master's,Divorced,Jacksonville,Florida,United States,50.0,2024-04-21
+CUST-0828,Barbara Brown,36,Female,84800.0,Marketing Manager,Bachelor's,Single,San Diego,California,United States,38.0,2024-06-29
+CUST-0829,Paul Clark,55,Male,127500.0,Professor,PhD,Divorced,San Diego,California,United States,62.0,2025-03-06
+CUST-0830,Daniel Robinson,24,Male,30500.0,Sales Manager,Bachelor's,Single,Philadelphia,Pennsylvania,United States,91.0,2023-12-27
+CUST-0831,Joseph Jackson,22,Male,36800.0,Accountant,Bachelor's,Single,Jacksonville,Florida,United States,61.0,2023-02-27
+CUST-0832,Brian Thompson,37,Male,75100.0,Accountant,Bachelor's,Married,Atlanta,Georgia,United States,57.0,2023-10-19
+CUST-0833,Susan Miller,46,Non-binary,43200.0,Graphic Designer,Associate Degree,Married,Miami,Florida,United States,66.0,2024-09-24
+CUST-0834,Barbara Thomas,45,Female,47800.0,Retail Associate,High School,Married,Chicago,Illinois,United States,61.0,2023-04-26
+CUST-0835,Joseph Martin,25,Male,67400.0,Data Scientist,Master's,Single,New York,New York,United States,66.0,2025-12-14
+CUST-0836,Donald Smith,47,Male,44500.0,Sales Representative,Associate Degree,Married,Nashville,Tennessee,United States,29.0,2024-02-17
+CUST-0837,Ronald Jones,29,Male,30400.0,Sales Representative,Associate Degree,Married,Philadelphia,Pennsylvania,United States,57.0,2024-10-24
+CUST-0838,John Smith,30,Male,49600.0,Marketing Manager,Bachelor's,Single,Atlanta,Georgia,United States,62.0,2023-10-18
+CUST-0839,Edward Brown,43,Male,73400.0,Sales Manager,Bachelor's,Divorced,Boston,Massachusetts,United States,57.0,2025-01-17
+CUST-0840,Jennifer Lopez,39,Female,71400.0,HR Specialist,Bachelor's,Single,San Francisco,California,United States,46.0,2023-07-26
+CUST-0841,Christopher Martinez,28,Male,43400.0,Accountant,Bachelor's,Married,Phoenix,Arizona,United States,85.0,2023-11-19
+CUST-0842,George Wilson,46,Male,100900.0,Sales Manager,Bachelor's,Married,Denver,Colorado,United States,49.0,2024-10-11
+CUST-0843,David Thompson,24,Male,48500.0,School Principal,Master's,Single,Nashville,Tennessee,United States,77.0,2024-12-31
+CUST-0844,Jessica Perez,63,Female,61700.0,School Principal,Master's,Married,Philadelphia,Pennsylvania,United States,55.0,2025-02-13
+CUST-0845,Charles White,26,Male,38000.0,HR Specialist,Bachelor's,Married,San Jose,California,United States,69.0,2023-09-18
+CUST-0846,David White,42,Male,91400.0,Software Engineer,Bachelor's,Single,Atlanta,Georgia,United States,62.0,2025-03-12
+CUST-0847,Sharon Harris,45,Female,110800.0,School Principal,Master's,Divorced,Los Angeles,California,United States,54.0,2024-01-08
+CUST-0848,Michelle Hernandez,31,Female,44300.0,Sales Manager,Bachelor's,Married,Nashville,Tennessee,United States,52.0,2024-03-28
+CUST-0849,Kenneth Jackson,21,Male,33100.0,Technician,Associate Degree,Single,Denver,Colorado,United States,80.0,2023-10-16
+CUST-0850,Christopher White,18,Male,21900.0,Retail Associate,High School,Single,San Diego,California,United States,100.0,2024-12-11
+CUST-0851,Lisa Garcia,34,Female,63900.0,Research Analyst,Master's,Single,Chicago,Illinois,United States,54.0,2024-11-18
+CUST-0852,Mark Smith,23,Male,21400.0,Driver,High School,Married,San Antonio,Texas,United States,56.0,2024-05-26
+CUST-0853,Dorothy Williams,41,Female,84100.0,Accountant,Bachelor's,Married,Dallas,Texas,United States,44.0,2023-08-10
+CUST-0854,George Smith,38,Male,90900.0,Professor,PhD,Divorced,San Francisco,California,United States,37.0,2025-06-16
+CUST-0855,Melissa Wilson,43,Female,62900.0,Marketing Manager,Bachelor's,Married,Indianapolis,Indiana,United States,68.0,2025-10-06
+CUST-0856,Laura Gonzalez,46,Female,127200.0,Senior Researcher,PhD,Single,Miami,Florida,United States,79.0,2025-02-07
+CUST-0857,Linda Clark,29,Female,51400.0,Financial Analyst,Bachelor's,Married,Atlanta,Georgia,United States,69.0,2024-04-06
+CUST-0858,Barbara Anderson,41,Female,98900.0,Software Engineer,Bachelor's,Single,Los Angeles,California,United States,22.0,2024-08-26
+CUST-0859,James Hernandez,54,Male,88700.0,Accountant,Bachelor's,Married,Houston,Texas,United States,35.0,2023-06-01
+CUST-0860,Christopher Garcia,42,Male,83400.0,Financial Analyst,Bachelor's,Single,Philadelphia,Pennsylvania,United States,39.0,2023-06-03
+CUST-0861,Emily Lewis,24,Female,58800.0,Senior Engineer,Master's,Single,Austin,Texas,United States,36.0,2025-09-15
+CUST-0862,Dorothy Smith,46,Female,48200.0,Graphic Designer,Associate Degree,Divorced,Philadelphia,Pennsylvania,United States,47.0,2025-06-08
+CUST-0863,Barbara Johnson,40,Female,63500.0,Technician,Associate Degree,Single,Austin,Texas,United States,62.0,2024-02-25
+CUST-0864,Richard Wilson,27,Male,47900.0,HR Specialist,Bachelor's,Married,Miami,Florida,United States,71.0,2024-06-27
+CUST-0865,Kevin Martinez,46,Male,41900.0,Sales Representative,Associate Degree,Single,San Diego,California,United States,56.0,2023-07-16
+CUST-0866,Patricia Gonzalez,29,Female,59600.0,School Principal,Master's,Married,Miami,Florida,United States,50.0,2025-10-02
+CUST-0867,William Johnson,52,Male,88700.0,Accountant,Bachelor's,Married,New York,New York,United States,79.0,2025-05-25
+CUST-0868,Robert Martinez,48,Male,87900.0,Sales Manager,Bachelor's,Divorced,Nashville,Tennessee,United States,58.0,2025-09-10
+CUST-0869,Richard Brown,33,Male,36300.0,Retail Associate,High School,Married,San Antonio,Texas,United States,79.0,2023-12-16
+CUST-0870,Carol Martinez,36,Female,81900.0,Senior Engineer,Master's,Married,Denver,Colorado,United States,63.0,2023-08-25
+CUST-0871,Karen Sanchez,18,Female,16400.0,Construction Worker,High School,Single,Denver,Colorado,United States,82.0,2025-09-28
+CUST-0872,Jeffrey Perez,43,Male,98600.0,Accountant,Bachelor's,Married,Chicago,Illinois,United States,43.0,2025-03-04
+CUST-0873,David Lopez,30,Male,58300.0,Financial Analyst,Bachelor's,Married,Jacksonville,Florida,United States,45.0,2024-01-18
+CUST-0874,Margaret Johnson,22,Female,36100.0,Accountant,Bachelor's,Divorced,Seattle,Washington,United States,60.0,2025-08-10
+CUST-0875,Thomas Davis,22,Male,35500.0,Sales Manager,Bachelor's,Married,Dallas,Texas,United States,84.0,2023-05-07
+CUST-0876,Elizabeth Harris,36,Female,43800.0,Customer Service,High School,Single,Houston,Texas,United States,55.0,2023-06-25
+CUST-0877,Kevin Lopez,28,Male,57100.0,School Principal,Master's,Single,Indianapolis,Indiana,United States,85.0,2024-04-10
+CUST-0878,Paul Johnson,28,Male,19200.0,Construction Worker,High School,Married,Boston,Massachusetts,United States,64.0,2025-05-07
+CUST-0879,Paul Perez,32,Male,62200.0,Sales Manager,Bachelor's,Married,Denver,Colorado,United States,68.0,2024-04-27
+CUST-0880,Ashley Martinez,22,Female,39900.0,Software Engineer,Bachelor's,Single,San Francisco,California,United States,89.0,2023-03-13
+CUST-0881,Kimberly Jackson,44,Female,102700.0,Teacher,Bachelor's,Married,Atlanta,Georgia,United States,53.0,2023-10-29
+CUST-0882,Joseph Harris,46,Non-binary,94700.0,Financial Analyst,Bachelor's,Single,Philadelphia,Pennsylvania,United States,42.0,2023-12-09
+CUST-0883,Susan Sanchez,25,Female,36500.0,Marketing Manager,Bachelor's,Married,Phoenix,Arizona,United States,100.0,2023-03-29
+CUST-0884,Sandra Williams,46,Female,80300.0,Research Analyst,Master's,Married,Indianapolis,Indiana,United States,60.0,2024-02-18
+CUST-0885,Timothy Lee,57,Male,110800.0,Data Scientist,Master's,Married,Nashville,Tennessee,United States,79.0,2024-06-12
+CUST-0886,Christopher Robinson,25,Male,34700.0,HR Specialist,Bachelor's,Married,Chicago,Illinois,United States,83.0,2023-06-28
+CUST-0887,Betty Moore,27,Female,56500.0,Financial Analyst,Bachelor's,Single,Miami,Florida,United States,73.0,2024-10-29
+CUST-0888,Jason Rodriguez,51,Male,131400.0,School Principal,Master's,Divorced,Seattle,Washington,United States,48.0,2023-01-26
+CUST-0889,Stephanie Thompson,35,Female,105100.0,School Principal,Master's,Single,Atlanta,Georgia,United States,62.0,2025-12-06
+CUST-0890,Ronald Wilson,18,Male,25800.0,Retail Associate,High School,Single,Indianapolis,Indiana,United States,100.0,2023-11-03
+CUST-0891,Elizabeth Jackson,36,Female,48400.0,Nurse Aide,Associate Degree,Divorced,Atlanta,Georgia,United States,37.0,2023-07-25
+CUST-0892,Cynthia Brown,50,Female,75100.0,Teacher,Bachelor's,Married,Houston,Texas,United States,65.0,2024-08-08
+CUST-0893,Sharon Moore,35,Female,33000.0,Driver,High School,Widowed,Indianapolis,Indiana,United States,27.0,2024-06-24
+CUST-0894,Betty Lee,43,Female,75800.0,Financial Analyst,Bachelor's,Divorced,Atlanta,Georgia,United States,71.0,2025-08-26
+CUST-0895,Patricia Garcia,24,Female,29600.0,Accountant,Bachelor's,Single,San Francisco,California,United States,74.0,2023-10-22
+CUST-0896,Michelle Martin,41,Female,54100.0,Graphic Designer,Associate Degree,Married,Los Angeles,California,United States,39.0,2025-03-21
+CUST-0897,Jeffrey Lewis,62,Male,80100.0,Senior Researcher,PhD,Married,San Diego,California,United States,32.0,2023-04-11
+CUST-0898,George Thomas,51,Male,77600.0,Accountant,Bachelor's,Single,Jacksonville,Florida,United States,9.0,2023-02-11
+CUST-0899,Lisa Clark,27,Female,48100.0,Sales Manager,Bachelor's,Married,San Jose,California,United States,81.0,2024-09-28
+CUST-0900,Thomas Clark,46,Male,48700.0,Graphic Designer,Associate Degree,Married,Houston,Texas,United States,58.0,2024-04-11
+CUST-0901,Elizabeth Martinez,29,Female,56100.0,HR Specialist,Bachelor's,Single,Seattle,Washington,United States,26.0,2024-10-19
+CUST-0902,Thomas White,28,Male,103000.0,Medical Specialist,PhD,Married,Nashville,Tennessee,United States,42.0,2023-07-02
+CUST-0903,Susan Anderson,45,Female,66900.0,Marketing Manager,Bachelor's,Married,Indianapolis,Indiana,United States,76.0,2025-09-19
+CUST-0904,Edward Taylor,31,Male,41100.0,Sales Representative,Associate Degree,Divorced,Los Angeles,California,United States,61.0,2025-11-21
+CUST-0905,Stephanie Garcia,34,Female,70500.0,Software Engineer,Bachelor's,Single,San Jose,California,United States,37.0,2025-11-03
+CUST-0906,Matthew Jones,35,Male,110700.0,School Principal,Master's,Married,Atlanta,Georgia,United States,59.0,2023-03-01
+CUST-0907,Barbara Miller,27,Female,50100.0,Sales Manager,Bachelor's,Divorced,San Antonio,Texas,United States,70.0,2023-04-29
+CUST-0908,Joseph Johnson,43,Male,89800.0,Financial Analyst,Bachelor's,Married,Los Angeles,California,United States,36.0,2025-01-08
+CUST-0909,Dorothy Miller,48,Female,74000.0,Accountant,Bachelor's,Single,Jacksonville,Florida,United States,55.0,2025-08-08
+CUST-0910,Steven Gonzalez,62,Male,93100.0,Professor,PhD,Divorced,New York,New York,United States,29.0,2024-05-10
+CUST-0911,Daniel Thomas,20,Male,34500.0,Nurse Aide,Associate Degree,Single,Seattle,Washington,United States,70.0,2023-12-30
+CUST-0912,Sharon Thomas,49,Female,65900.0,Teacher,Bachelor's,Single,Miami,Florida,United States,59.0,2024-12-17
+CUST-0913,Nancy Garcia,39,Female,69600.0,Sales Manager,Bachelor's,Single,Dallas,Texas,United States,44.0,2023-07-05
+CUST-0914,Karen Smith,48,Female,123700.0,Management Consultant,Master's,Married,Los Angeles,California,United States,65.0,2023-11-30
+CUST-0915,Sharon Jackson,35,Female,106800.0,Data Scientist,Master's,Married,San Diego,California,United States,75.0,2024-04-06
+CUST-0916,Kevin Miller,71,Male,50200.0,Senior Researcher,PhD,Divorced,Indianapolis,Indiana,United States,57.0,2025-11-17
+CUST-0917,Mary Ramirez,37,Female,42000.0,Customer Service,High School,Married,New York,New York,United States,53.0,2025-08-28
+CUST-0918,Ryan Jones,37,Male,79600.0,HR Specialist,Bachelor's,Single,Philadelphia,Pennsylvania,United States,4.0,2023-01-18
+CUST-0919,Jessica Rodriguez,28,Female,52200.0,School Principal,Master's,Married,San Jose,California,United States,69.0,2024-07-17
+CUST-0920,Sandra Lewis,28,Female,42200.0,Financial Analyst,Bachelor's,Married,Jacksonville,Florida,United States,70.0,2025-07-29
+CUST-0921,Sarah Miller,42,Female,118200.0,Management Consultant,Master's,Married,San Jose,California,United States,73.0,2025-12-02
+CUST-0922,Timothy Martin,27,Male,55000.0,Financial Analyst,Bachelor's,Married,Atlanta,Georgia,United States,71.0,2023-07-29
+CUST-0923,Mary Taylor,27,Female,17800.0,Customer Service,High School,Married,Jacksonville,Florida,United States,71.0,2024-08-01
+CUST-0924,Karen Perez,18,Female,17100.0,Retail Associate,High School,Single,Denver,Colorado,United States,97.0,2023-05-11
+CUST-0925,Lisa Rodriguez,41,Female,65200.0,Sales Representative,Associate Degree,Single,Dallas,Texas,United States,57.0,2024-06-18
+CUST-0926,Carol Thompson,18,Female,23100.0,Customer Service,High School,Single,San Jose,California,United States,74.0,2024-01-21
+CUST-0927,William Taylor,45,Male,76300.0,Sales Manager,Bachelor's,Married,San Diego,California,United States,52.0,2023-04-27
+CUST-0928,Stephanie Ramirez,24,Female,48700.0,Sales Manager,Bachelor's,Single,Nashville,Tennessee,United States,22.0,2025-04-07
+CUST-0929,Kevin Hernandez,71,Male,47800.0,HR Specialist,Bachelor's,Married,Phoenix,Arizona,United States,35.0,2023-02-22
+CUST-0930,Carol Thomas,34,Female,58500.0,Accountant,Bachelor's,Divorced,Dallas,Texas,United States,46.0,2025-05-07
+CUST-0931,Matthew Gonzalez,43,Male,,,Bachelor's,,Los Angeles,California,United States,,2024-01-24
+CUST-0932,Christopher White,34,Male,108700.0,Principal Scientist,PhD,Single,Miami,Florida,United States,56.0,2025-09-01
+CUST-0933,Cynthia Perez,49,Female,58700.0,Sales Representative,Associate Degree,Married,Boston,Massachusetts,United States,45.0,2024-09-06
+CUST-0934,Jason Garcia,41,Male,87800.0,Sales Manager,Bachelor's,Married,Miami,Florida,United States,48.0,2024-01-06
+CUST-0935,Charles Brown,40,Male,76300.0,Management Consultant,Master's,Married,Phoenix,Arizona,United States,49.0,2024-06-13
+CUST-0936,George Sanchez,41,Male,104500.0,School Principal,Master's,Divorced,Philadelphia,Pennsylvania,United States,70.0,2024-11-18
+CUST-0937,Kenneth Williams,48,Male,63800.0,Marketing Manager,Bachelor's,Single,Jacksonville,Florida,United States,34.0,2024-04-02
+CUST-0938,George Ramirez,53,Male,119700.0,Senior Researcher,PhD,Married,Indianapolis,Indiana,United States,76.0,2024-11-09
+CUST-0939,Daniel Rodriguez,48,Male,43000.0,Nurse Aide,Associate Degree,Married,San Jose,California,United States,42.0,2025-08-07
+CUST-0940,Jason Brown,36,Male,40500.0,Construction Worker,High School,Married,Los Angeles,California,United States,49.0,2023-05-26
+CUST-0941,Donald Lewis,31,Male,57800.0,Marketing Manager,Bachelor's,Married,Boston,Massachusetts,United States,59.0,2023-09-03
+CUST-0942,Sharon Perez,54,Female,77500.0,Management Consultant,Master's,Single,Boston,Massachusetts,United States,87.0,2024-09-03
+CUST-0943,Anthony Johnson,38,Male,43300.0,Food Service worker,High School,Single,Phoenix,Arizona,United States,66.0,2024-02-15
+CUST-0944,Christopher Wilson,29,Male,52000.0,Teacher,Bachelor's,Single,Seattle,Washington,United States,49.0,2023-10-21
+CUST-0945,Christopher Ramirez,49,Male,165100.0,Principal Scientist,PhD,Single,Chicago,Illinois,United States,59.0,2025-09-25
+CUST-0946,Lisa Lee,23,Female,36700.0,Marketing Manager,Bachelor's,Single,Austin,Texas,United States,81.0,2023-04-29
+CUST-0947,Mary Anderson,26,Female,23300.0,Sales Representative,Associate Degree,Single,San Antonio,Texas,United States,92.0,2023-12-12
+CUST-0948,Donna Harris,27,Female,54700.0,Marketing Manager,Bachelor's,Single,Denver,Colorado,United States,77.0,2023-06-30
+CUST-0949,William Martin,22,Male,21900.0,Construction Worker,High School,Married,Indianapolis,Indiana,United States,100.0,2025-04-06
+CUST-0950,Anthony Thomas,32,Male,59200.0,Management Consultant,Master's,Married,New York,New York,United States,33.0,2023-03-19
+CUST-0951,Emily Miller,18,Female,23700.0,Customer Service,High School,Single,Jacksonville,Florida,United States,61.0,2023-01-29
+CUST-0952,Jeffrey Hernandez,25,Male,45800.0,Sales Manager,Bachelor's,Married,Boston,Massachusetts,United States,64.0,2024-01-26
+CUST-0953,James Perez,41,Male,99500.0,Software Engineer,Bachelor's,Single,San Diego,California,United States,39.0,2024-04-08
+CUST-0954,Dorothy Lewis,47,Female,66600.0,Accountant,Bachelor's,Married,San Jose,California,United States,54.0,2023-09-22
+CUST-0955,Michael Gonzalez,56,Male,122800.0,School Principal,Master's,Divorced,Atlanta,Georgia,United States,86.0,2024-09-18
+CUST-0956,Barbara Williams,46,Female,42600.0,Retail Associate,High School,Married,San Jose,California,United States,56.0,2024-08-18
+CUST-0957,Mark White,37,Male,76600.0,School Principal,Master's,Married,Nashville,Tennessee,United States,55.0,2025-12-09
+CUST-0958,Christopher Wilson,40,Male,41300.0,Customer Service,High School,Married,Phoenix,Arizona,United States,19.0,2024-12-02
+CUST-0959,Laura Thomas,34,Female,35100.0,Sales Representative,Associate Degree,Divorced,San Antonio,Texas,United States,78.0,2023-12-04
+CUST-0960,Ryan Robinson,45,Male,83500.0,Sales Manager,Bachelor's,Single,San Francisco,California,United States,48.0,2023-02-09
+CUST-0961,Jessica Davis,29,Female,43200.0,HR Specialist,Bachelor's,Married,Phoenix,Arizona,United States,49.0,2024-03-08
+CUST-0962,Melissa Smith,47,Female,85000.0,Teacher,Bachelor's,Married,Boston,Massachusetts,United States,66.0,2023-12-13
+CUST-0963,Linda Lopez,37,Female,67400.0,HR Specialist,Bachelor's,Single,Los Angeles,California,United States,59.0,2025-02-07
+CUST-0964,Laura Lee,30,Female,49400.0,Accountant,Bachelor's,Married,Miami,Florida,United States,48.0,2023-04-10
+CUST-0965,Michelle Johnson,56,Female,74200.0,HR Specialist,Bachelor's,Married,Houston,Texas,United States,50.0,2023-02-10
+CUST-0966,John Thompson,54,Male,80000.0,Software Engineer,Bachelor's,Married,Indianapolis,Indiana,United States,53.0,2025-06-28
+CUST-0967,Betty Brown,37,Female,52000.0,Nurse Aide,Associate Degree,Married,Dallas,Texas,United States,49.0,2025-08-29
+CUST-0968,Dorothy Jones,31,Female,26400.0,Food Service worker,High School,Married,New York,New York,United States,95.0,2024-09-08
+CUST-0969,Anthony Perez,32,Male,31400.0,Technician,Associate Degree,Married,Boston,Massachusetts,United States,68.0,2024-07-06
+CUST-0970,Joshua Martin,46,Male,93000.0,HR Specialist,Bachelor's,Married,Phoenix,Arizona,United States,98.0,2025-05-07
+CUST-0971,Timothy Lewis,20,Male,,,Associate Degree,,Boston,Massachusetts,United States,,2023-08-30
+CUST-0972,Karen Brown,33,Female,105800.0,Senior Engineer,Master's,Single,Denver,Colorado,United States,64.0,2024-02-11
+CUST-0973,Michelle Miller,38,Female,76600.0,Sales Manager,Bachelor's,Single,Dallas,Texas,United States,48.0,2025-12-07
+CUST-0974,Susan Lopez,28,Female,91400.0,Medical Specialist,PhD,Divorced,San Jose,California,United States,100.0,2023-11-25
+CUST-0975,John Moore,35,Male,71300.0,Financial Analyst,Bachelor's,Married,San Antonio,Texas,United States,28.0,2025-09-11
+CUST-0976,Christopher Davis,48,Male,51500.0,Technician,Associate Degree,Married,New York,New York,United States,52.0,2023-07-02
+CUST-0977,Cynthia Brown,50,Female,130400.0,School Principal,Master's,Divorced,Denver,Colorado,United States,75.0,2023-11-02
+CUST-0978,Jennifer Harris,64,Female,69400.0,Teacher,Bachelor's,Married,Chicago,Illinois,United States,29.0,2023-07-27
+CUST-0979,Jeffrey Rodriguez,35,Male,75600.0,HR Specialist,Bachelor's,Married,San Diego,California,United States,39.0,2025-07-24
+CUST-0980,Andrew Rodriguez,20,Non-binary,34100.0,Graphic Designer,Associate Degree,Single,Los Angeles,California,United States,77.0,2023-07-24
+CUST-0981,Rebecca Garcia,45,Female,129700.0,Senior Engineer,Master's,Single,San Jose,California,United States,62.0,2025-01-07
+CUST-0982,Ronald Perez,46,Male,74700.0,Accountant,Bachelor's,Single,Indianapolis,Indiana,United States,52.0,2023-08-26
+CUST-0983,Linda Ramirez,33,Female,78500.0,Sales Manager,Bachelor's,Single,Los Angeles,California,United States,31.0,2023-01-20
+CUST-0984,Sharon Jones,37,Female,62200.0,HR Specialist,Bachelor's,Single,Philadelphia,Pennsylvania,United States,56.0,2024-11-04
+CUST-0985,Daniel Lewis,40,Male,66500.0,Graphic Designer,Associate Degree,Married,Nashville,Tennessee,United States,28.0,2024-07-03
+CUST-0986,Laura White,42,Female,61600.0,Software Engineer,Bachelor's,Married,Jacksonville,Florida,United States,74.0,2024-12-02
+CUST-0987,David Brown,49,Male,81100.0,Financial Analyst,Bachelor's,Divorced,San Francisco,California,United States,86.0,2025-07-23
+CUST-0988,Thomas Clark,22,Male,33700.0,Financial Analyst,Bachelor's,Married,Denver,Colorado,United States,67.0,2025-05-13
+CUST-0989,Carol Lewis,36,Female,77600.0,Sales Manager,Bachelor's,Single,Philadelphia,Pennsylvania,United States,46.0,2023-08-20
+CUST-0990,Elizabeth Thompson,25,Female,32700.0,Technician,Associate Degree,Divorced,Philadelphia,Pennsylvania,United States,79.0,2023-08-01
+CUST-0991,Sandra Robinson,44,Female,131000.0,School Principal,Master's,Married,Denver,Colorado,United States,68.0,2025-06-16
+CUST-0992,Barbara Martin,19,Female,20000.0,Construction Worker,High School,Single,Jacksonville,Florida,United States,79.0,2023-03-01
+CUST-0993,Sharon Perez,29,Female,24100.0,Customer Service,High School,Divorced,Phoenix,Arizona,United States,56.0,2025-09-16
+CUST-0994,Ryan Thomas,22,Male,34300.0,Software Engineer,Bachelor's,Single,Indianapolis,Indiana,United States,90.0,2025-06-21
+CUST-0995,Patricia Williams,27,Female,26200.0,Driver,High School,Single,Austin,Texas,United States,76.0,2023-01-26
+CUST-0996,Brian Ramirez,27,Male,26500.0,Customer Service,High School,Single,Boston,Massachusetts,United States,77.0,2024-04-03
+CUST-0997,Amanda Ramirez,46,Female,123900.0,Product Manager,Master's,Single,Boston,Massachusetts,United States,79.0,2025-12-07
+CUST-0998,Dorothy Thompson,24,Female,60500.0,School Principal,Master's,Single,Houston,Texas,United States,70.0,2025-06-05
+CUST-0999,Betty White,26,Non-binary,24000.0,Administrative Assistant,Associate Degree,Married,Denver,Colorado,United States,68.0,2024-12-09
+CUST-1000,Kevin Perez,58,Male,153400.0,Medical Specialist,PhD,Married,Phoenix,Arizona,United States,60.0,2023-04-22
+CUST-1001,Mary Lee,28,Female,29600.0,Food Service worker,High School,Married,Boston,Massachusetts,United States,74.0,2025-08-19
+CUST-1002,Jason Thomas,44,Male,69900.0,Sales Manager,Bachelor's,Divorced,Philadelphia,Pennsylvania,United States,44.0,2023-06-03
+CUST-1003,Deborah Thomas,31,Female,27700.0,Driver,High School,Single,San Diego,California,United States,100.0,2024-11-08
+CUST-1004,Thomas Johnson,36,Male,78600.0,Teacher,Bachelor's,Married,San Diego,California,United States,52.0,2025-02-14
+CUST-1005,Matthew Clark,22,Male,21000.0,Food Service worker,High School,Single,Chicago,Illinois,United States,61.0,2025-07-29
+CUST-1006,Mark Sanchez,44,Male,,,Bachelor's,,Seattle,Washington,United States,,2023-06-30
+CUST-1007,Sharon Thomas,32,Female,26100.0,Construction Worker,High School,Divorced,Austin,Texas,United States,53.0,2023-09-01
+CUST-1008,Donald White,33,Male,60200.0,HR Specialist,Bachelor's,Married,New York,New York,United States,55.0,2023-07-30
+CUST-1009,Matthew Wilson,35,Male,29700.0,Retail Associate,High School,Married,Miami,Florida,United States,51.0,2023-01-01
+CUST-1010,Timothy Williams,32,Male,68400.0,School Principal,Master's,Single,Nashville,Tennessee,United States,65.0,2024-09-15
+CUST-1011,Laura Taylor,66,Female,65100.0,Teacher,Bachelor's,Married,San Antonio,Texas,United States,52.0,2025-07-23
+CUST-1012,Lisa Lopez,31,Female,25500.0,Retail Associate,High School,Divorced,San Diego,California,United States,43.0,2025-07-19
+CUST-1013,Lisa Moore,45,Female,98300.0,School Principal,Master's,Married,Nashville,Tennessee,United States,44.0,2025-08-26
+CUST-1014,Dorothy Perez,35,Female,69600.0,Accountant,Bachelor's,Married,Seattle,Washington,United States,38.0,2023-08-22
+CUST-1015,Linda Harris,40,Female,59100.0,Administrative Assistant,Associate Degree,Married,New York,New York,United States,66.0,2024-11-30
+CUST-1016,Daniel Clark,33,Male,28400.0,Customer Service,High School,Married,San Jose,California,United States,91.0,2025-12-05
+CUST-1017,Nancy Thompson,36,Female,81900.0,Software Engineer,Bachelor's,Married,Los Angeles,California,United States,39.0,2023-12-03
+CUST-1018,Ashley Jones,35,Female,109200.0,Research Analyst,Master's,Married,Indianapolis,Indiana,United States,43.0,2023-08-08
+CUST-1019,Sarah Martin,31,Female,72600.0,Data Scientist,Master's,Single,San Antonio,Texas,United States,43.0,2023-09-05
+CUST-1020,Ryan Ramirez,33,Male,61400.0,Financial Analyst,Bachelor's,Married,San Antonio,Texas,United States,40.0,2025-07-25
+CUST-1021,Timothy Sanchez,41,Male,88800.0,Marketing Manager,Bachelor's,Married,Austin,Texas,United States,58.0,2023-08-09
+CUST-1022,Edward Wilson,40,Male,28300.0,Retail Associate,High School,Married,Atlanta,Georgia,United States,51.0,2023-09-10
+CUST-1023,Edward Lewis,27,Male,60800.0,Management Consultant,Master's,Married,Seattle,Washington,United States,80.0,2025-10-29
+CUST-1024,Elizabeth Thomas,29,Female,26200.0,Technician,Associate Degree,Married,Boston,Massachusetts,United States,89.0,2023-04-10
+CUST-1025,Paul Robinson,28,Male,41200.0,Financial Analyst,Bachelor's,Married,Atlanta,Georgia,United States,71.0,2025-09-16
+CUST-1026,Cynthia Taylor,59,Female,86400.0,Data Scientist,Master's,Married,Atlanta,Georgia,United States,58.0,2023-12-22
+CUST-1027,Melissa Clark,51,Female,49900.0,Administrative Assistant,Associate Degree,Married,Houston,Texas,United States,58.0,2025-03-04
+CUST-1028,Kevin Martin,42,Male,127000.0,School Principal,Master's,Married,Austin,Texas,United States,78.0,2025-10-29
+CUST-1029,Jeffrey Gonzalez,43,Male,52600.0,Graphic Designer,Associate Degree,Divorced,Nashville,Tennessee,United States,60.0,2024-05-23
+CUST-1030,Thomas Gonzalez,28,Male,37200.0,Accountant,Bachelor's,Married,San Jose,California,United States,63.0,2025-07-16
+CUST-1031,Stephanie Jones,28,Female,37600.0,Marketing Manager,Bachelor's,Single,Indianapolis,Indiana,United States,80.0,2025-11-15
+CUST-1032,Karen Clark,25,Female,48800.0,Research Analyst,Master's,Divorced,Miami,Florida,United States,66.0,2024-10-04
+CUST-1033,Brian White,51,Male,104100.0,Teacher,Bachelor's,Married,San Antonio,Texas,United States,70.0,2024-02-16
+CUST-1034,Susan Martin,34,Female,24800.0,Customer Service,High School,Single,San Jose,California,United States,33.0,2024-12-08
+CUST-1035,Ryan Perez,41,Male,68400.0,Marketing Manager,Bachelor's,Widowed,Philadelphia,Pennsylvania,United States,69.0,2025-10-28
+CUST-1036,Paul Thompson,28,Male,41900.0,Sales Representative,Associate Degree,Married,Houston,Texas,United States,57.0,2024-12-22
+CUST-1037,Barbara Thomas,30,Non-binary,46400.0,Nurse Aide,Associate Degree,Single,Atlanta,Georgia,United States,63.0,2025-05-04
+CUST-1038,Amanda White,20,Female,27600.0,Nurse Aide,Associate Degree,Single,San Jose,California,United States,69.0,2025-05-15
+CUST-1039,Amanda Smith,27,Non-binary,20200.0,Freelancer,High School,Married,Houston,Texas,United States,44.0,2023-02-21
+CUST-1040,Betty Jones,43,Female,92700.0,Senior Engineer,Master's,Divorced,Los Angeles,California,United States,69.0,2024-02-14
+CUST-1041,Thomas Harris,22,Male,36600.0,Sales Manager,Bachelor's,Married,Philadelphia,Pennsylvania,United States,73.0,2024-08-09
+CUST-1042,Kevin Rodriguez,35,Male,79700.0,Marketing Manager,Bachelor's,Married,Los Angeles,California,United States,29.0,2024-08-27
+CUST-1043,Susan Harris,23,Female,30500.0,Teacher,Bachelor's,Single,Los Angeles,California,United States,61.0,2025-01-04
+CUST-1044,Timothy Anderson,29,Male,85400.0,Senior Engineer,Master's,Single,Nashville,Tennessee,United States,68.0,2024-04-04
+CUST-1045,Melissa Lee,68,Female,62200.0,Teacher,Bachelor's,Widowed,San Francisco,California,United States,6.0,2024-05-01
+CUST-1046,Steven Sanchez,35,Male,84200.0,Research Analyst,Master's,Married,San Jose,California,United States,42.0,2023-04-07
+CUST-1047,Cynthia Gonzalez,38,Female,29200.0,Construction Worker,High School,Divorced,Indianapolis,Indiana,United States,60.0,2024-10-02
+CUST-1048,Paul Johnson,22,Male,30900.0,Software Engineer,Bachelor's,Single,Dallas,Texas,United States,45.0,2024-02-20
+CUST-1049,Joshua Ramirez,43,Male,94100.0,Management Consultant,Master's,Single,San Diego,California,United States,54.0,2025-01-23
+CUST-1050,Deborah Jackson,36,Female,59900.0,Nurse Aide,Associate Degree,Single,Nashville,Tennessee,United States,62.0,2024-02-07
+CUST-1051,Deborah White,18,Female,16500.0,Food Service worker,High School,Single,San Jose,California,United States,82.0,2025-07-08
+CUST-1052,Barbara Perez,39,Female,115700.0,Professor,PhD,Married,Philadelphia,Pennsylvania,United States,67.0,2023-12-22
+CUST-1053,Melissa Taylor,31,Female,50400.0,Software Engineer,Bachelor's,Married,San Francisco,California,United States,44.0,2023-03-25
+CUST-1054,Sandra Rodriguez,29,Female,45200.0,Nurse Aide,Associate Degree,Divorced,Dallas,Texas,United States,40.0,2023-09-24
+CUST-1055,David Jackson,38,Male,90600.0,Sales Manager,Bachelor's,Married,Dallas,Texas,United States,34.0,2023-01-12
+CUST-1056,Lisa Anderson,49,Female,58600.0,HR Specialist,Bachelor's,Divorced,Phoenix,Arizona,United States,51.0,2023-03-23
+CUST-1057,William Robinson,29,Male,56600.0,Accountant,Bachelor's,Single,Nashville,Tennessee,United States,60.0,2023-04-15
+CUST-1058,Edward Robinson,36,Male,34200.0,Customer Service,High School,Married,Nashville,Tennessee,United States,50.0,2024-09-08
+CUST-1059,Donald Sanchez,41,Male,107200.0,Executive Director,PhD,Married,Miami,Florida,United States,57.0,2025-01-03
+CUST-1060,Robert Sanchez,27,Male,44400.0,Research Analyst,Master's,Divorced,Austin,Texas,United States,96.0,2025-12-12
+CUST-1061,Joseph Garcia,32,Male,66100.0,Teacher,Bachelor's,Married,Chicago,Illinois,United States,53.0,2025-10-31
+CUST-1062,Barbara Wilson,30,Female,43600.0,Teacher,Bachelor's,Married,Miami,Florida,United States,47.0,2025-04-06
+CUST-1063,Jennifer Lopez,51,Female,72400.0,Marketing Manager,Bachelor's,Married,San Antonio,Texas,United States,40.0,2024-11-10
+CUST-1064,Lisa Lopez,38,Female,110900.0,Product Manager,Master's,Married,San Antonio,Texas,United States,68.0,2025-12-22
+CUST-1065,Donald Moore,32,Male,30300.0,Technician,Associate Degree,Married,Houston,Texas,United States,84.0,2024-12-09
+CUST-1066,Margaret Davis,61,Female,85800.0,HR Specialist,Bachelor's,Divorced,Nashville,Tennessee,United States,46.0,2024-05-14
+CUST-1067,Patricia Perez,39,Female,59200.0,Accountant,Bachelor's,Single,San Francisco,California,United States,58.0,2023-08-21
+CUST-1068,Betty Rodriguez,33,Female,67200.0,Teacher,Bachelor's,Single,San Jose,California,United States,83.0,2023-02-20
+CUST-1069,Ryan Taylor,22,Male,48600.0,Sales Manager,Bachelor's,Single,Jacksonville,Florida,United States,93.0,2025-11-19
+CUST-1070,Stephanie Taylor,31,Female,34200.0,Construction Worker,High School,Divorced,Denver,Colorado,United States,39.0,2023-03-31
+CUST-1071,Karen Lewis,25,Female,30000.0,HR Specialist,Bachelor's,Single,San Antonio,Texas,United States,40.0,2024-10-18
+CUST-1072,Kimberly Williams,31,Female,42200.0,Technician,Associate Degree,Divorced,Philadelphia,Pennsylvania,United States,49.0,2025-12-28
+CUST-1073,Mary Lee,55,Female,83600.0,Senior Engineer,Master's,Single,San Antonio,Texas,United States,29.0,2024-03-12
+CUST-1074,Sharon Perez,28,Female,45900.0,Management Consultant,Master's,Married,Houston,Texas,United States,47.0,2024-02-26
+CUST-1075,Paul Clark,42,Male,45000.0,Graphic Designer,Associate Degree,Married,Chicago,Illinois,United States,42.0,2023-11-11
+CUST-1076,Mary Anderson,40,Female,114400.0,Research Analyst,Master's,Married,Austin,Texas,United States,65.0,2023-03-19
+CUST-1077,Jennifer Williams,40,Female,128000.0,Senior Engineer,Master's,Single,Philadelphia,Pennsylvania,United States,100.0,2024-05-30
+CUST-1078,Paul Williams,20,Male,29800.0,Nurse Aide,Associate Degree,Single,San Diego,California,United States,92.0,2024-06-13
+CUST-1079,Anthony Gonzalez,37,Male,102900.0,Management Consultant,Master's,Married,San Francisco,California,United States,41.0,2025-06-05
+CUST-1080,Lisa Smith,26,Female,39400.0,Financial Analyst,Bachelor's,Divorced,Houston,Texas,United States,84.0,2025-12-31
+CUST-1081,Mary Lee,29,Female,26200.0,Customer Service,High School,Married,Nashville,Tennessee,United States,56.0,2023-05-10
+CUST-1082,Deborah White,25,Female,35000.0,Teacher,Bachelor's,Married,Los Angeles,California,United States,77.0,2023-05-29
+CUST-1083,Nancy Robinson,42,Female,119700.0,School Principal,Master's,Married,Houston,Texas,United States,77.0,2024-08-16
+CUST-1084,Ronald Perez,37,Male,58900.0,Accountant,Bachelor's,Single,Nashville,Tennessee,United States,44.0,2023-06-27
+CUST-1085,Charles Harris,29,Male,42800.0,Financial Analyst,Bachelor's,Married,San Francisco,California,United States,72.0,2025-03-20
+CUST-1086,Rebecca Perez,57,Female,86700.0,Software Engineer,Bachelor's,Married,Denver,Colorado,United States,57.0,2023-11-17
+CUST-1087,Paul Davis,52,Male,61500.0,Marketing Manager,Bachelor's,Married,San Francisco,California,United States,75.0,2024-08-27
+CUST-1088,Kenneth Jones,33,Male,87400.0,Product Manager,Master's,Single,Jacksonville,Florida,United States,57.0,2023-01-23
+CUST-1089,Emily Ramirez,34,Female,26900.0,Freelancer,High School,Single,Phoenix,Arizona,United States,55.0,2023-09-10
+CUST-1090,Patricia Smith,35,Female,58100.0,Teacher,Bachelor's,Single,Nashville,Tennessee,United States,50.0,2025-03-18
+CUST-1091,Emily Moore,43,Female,65800.0,Software Engineer,Bachelor's,Married,San Jose,California,United States,55.0,2024-03-06
+CUST-1092,Melissa White,49,Female,83900.0,Research Analyst,Master's,Divorced,Jacksonville,Florida,United States,78.0,2024-03-09
+CUST-1093,Sandra Lewis,36,Female,80100.0,Research Analyst,Master's,Single,Boston,Massachusetts,United States,13.0,2023-10-19
+CUST-1094,David Garcia,38,Male,77800.0,Data Scientist,Master's,Married,Nashville,Tennessee,United States,25.0,2024-06-01
+CUST-1095,Susan Brown,41,Female,61300.0,Marketing Manager,Bachelor's,Married,Atlanta,Georgia,United States,66.0,2023-04-22
+CUST-1096,Sharon Harris,22,Female,22700.0,Freelancer,High School,Married,Seattle,Washington,United States,90.0,2023-05-30
+CUST-1097,Karen Perez,56,Female,41100.0,Technician,Associate Degree,Married,Dallas,Texas,United States,36.0,2023-07-21
+CUST-1098,Susan White,50,Female,104300.0,School Principal,Master's,Married,Denver,Colorado,United States,58.0,2024-11-08
+CUST-1099,Daniel Jones,30,Male,61700.0,HR Specialist,Bachelor's,Married,San Diego,California,United States,75.0,2023-07-24
+CUST-1100,Karen Martin,28,Female,20600.0,Retail Associate,High School,Single,San Antonio,Texas,United States,94.0,2024-10-12
+CUST-1101,Ashley Anderson,57,Female,,,Master's,,Nashville,Tennessee,United States,,2024-09-18
+CUST-1102,Margaret Jackson,42,Non-binary,97900.0,Data Scientist,Master's,Married,Atlanta,Georgia,United States,29.0,2025-01-16
+CUST-1103,Stephanie Hernandez,24,Female,56800.0,Management Consultant,Master's,Single,Philadelphia,Pennsylvania,United States,90.0,2023-01-10
+CUST-1104,Lisa Davis,22,Female,41900.0,Sales Manager,Bachelor's,Single,San Diego,California,United States,70.0,2025-06-12
+CUST-1105,Thomas Clark,31,Male,59300.0,Product Manager,Master's,Married,Phoenix,Arizona,United States,46.0,2024-11-10
+CUST-1106,Laura Thomas,27,Female,37000.0,Graphic Designer,Associate Degree,Single,Seattle,Washington,United States,55.0,2025-01-04
+CUST-1107,Edward Martinez,34,Male,48500.0,Graphic Designer,Associate Degree,Single,Miami,Florida,United States,25.0,2023-08-11
+CUST-1108,Barbara Lee,33,Female,80600.0,Teacher,Bachelor's,Married,Chicago,Illinois,United States,40.0,2024-07-28
+CUST-1109,Sharon Clark,28,Female,23400.0,Food Service worker,High School,Single,Miami,Florida,United States,87.0,2024-02-07
+CUST-1110,Thomas White,33,Male,76800.0,HR Specialist,Bachelor's,Married,Chicago,Illinois,United States,20.0,2023-06-04
+CUST-1111,Laura Smith,39,Female,55800.0,Sales Manager,Bachelor's,Single,Boston,Massachusetts,United States,36.0,2023-03-05
+CUST-1112,Rebecca Jackson,46,Female,131900.0,School Principal,Master's,Divorced,San Francisco,California,United States,60.0,2024-03-11
+CUST-1113,Ryan Johnson,48,Male,79200.0,School Principal,Master's,Single,Dallas,Texas,United States,23.0,2025-08-24
+CUST-1114,Carol Harris,28,Female,35100.0,Marketing Manager,Bachelor's,Married,Jacksonville,Florida,United States,68.0,2025-03-14
+CUST-1115,Jessica Lewis,25,Female,18500.0,Freelancer,High School,Married,San Jose,California,United States,59.0,2023-10-02
+CUST-1116,Mark Taylor,46,Male,167600.0,Executive Director,PhD,Married,Chicago,Illinois,United States,67.0,2025-03-23
+CUST-1117,Daniel Taylor,35,Male,25000.0,Retail Associate,High School,Married,San Diego,California,United States,81.0,2023-12-06
+CUST-1118,Edward Taylor,38,Male,64600.0,Marketing Manager,Bachelor's,Married,Seattle,Washington,United States,30.0,2023-11-23
+CUST-1119,Barbara Jackson,37,Female,93800.0,School Principal,Master's,Single,Phoenix,Arizona,United States,55.0,2025-09-17
+CUST-1120,Daniel Johnson,47,Male,149500.0,Principal Scientist,PhD,Married,Denver,Colorado,United States,48.0,2024-04-19
+CUST-1121,Robert Rodriguez,44,Male,99600.0,Accountant,Bachelor's,Single,San Diego,California,United States,47.0,2023-03-29
+CUST-1122,Amanda Miller,34,Female,42000.0,Nurse Aide,Associate Degree,Single,Jacksonville,Florida,United States,59.0,2025-03-05
+CUST-1123,Donald Robinson,49,Male,174000.0,Medical Specialist,PhD,Married,Los Angeles,California,United States,62.0,2023-03-23
+CUST-1124,Kenneth Hernandez,60,Male,57800.0,Software Engineer,Bachelor's,Single,Boston,Massachusetts,United States,49.0,2024-07-14
+CUST-1125,Timothy White,41,Male,94000.0,Accountant,Bachelor's,Married,Atlanta,Georgia,United States,32.0,2023-12-23
+CUST-1126,Betty Lee,23,Female,35500.0,Financial Analyst,Bachelor's,Single,Jacksonville,Florida,United States,67.0,2023-06-09
+CUST-1127,Kimberly Rodriguez,36,Female,69700.0,Financial Analyst,Bachelor's,Married,San Diego,California,United States,60.0,2025-11-23
+CUST-1128,Betty Lopez,20,Female,35500.0,Sales Representative,Associate Degree,Single,Denver,Colorado,United States,40.0,2025-09-14
+CUST-1129,Jeffrey Martin,60,Male,39700.0,Retail Associate,High School,Married,Boston,Massachusetts,United States,56.0,2023-10-12
+CUST-1130,Jeffrey Garcia,45,Non-binary,103300.0,Data Scientist,Master's,Married,Chicago,Illinois,United States,63.0,2025-11-19
+CUST-1131,Carol Rodriguez,24,Female,56000.0,Data Scientist,Master's,Single,Phoenix,Arizona,United States,64.0,2024-01-18
+CUST-1132,David Lopez,54,Male,109400.0,School Principal,Master's,Single,Houston,Texas,United States,88.0,2024-04-16
+CUST-1133,Anthony Sanchez,18,Male,15400.0,Driver,High School,Single,Houston,Texas,United States,88.0,2025-09-13
+CUST-1134,Kevin Thomas,34,Male,41000.0,Graphic Designer,Associate Degree,Married,San Antonio,Texas,United States,56.0,2023-11-27
+CUST-1135,Kenneth Clark,42,Male,97300.0,Medical Specialist,PhD,Married,New York,New York,United States,26.0,2024-05-14
+CUST-1136,Patricia Jones,35,Female,83400.0,Teacher,Bachelor's,Single,Atlanta,Georgia,United States,50.0,2023-11-26
+CUST-1137,Elizabeth Lee,36,Female,45900.0,Nurse Aide,Associate Degree,Married,Los Angeles,California,United States,45.0,2023-10-28
+CUST-1138,John Garcia,37,Male,48300.0,Sales Representative,Associate Degree,Married,Philadelphia,Pennsylvania,United States,34.0,2025-11-24
+CUST-1139,Matthew Martin,74,Male,43800.0,School Principal,Master's,Married,New York,New York,United States,25.0,2024-08-03
+CUST-1140,Robert Miller,45,Male,77300.0,Financial Analyst,Bachelor's,Married,Nashville,Tennessee,United States,37.0,2025-08-23
+CUST-1141,Jason Thomas,34,Male,72100.0,Marketing Manager,Bachelor's,Married,San Diego,California,United States,42.0,2025-04-21
+CUST-1142,Joshua Jones,31,Male,71400.0,Sales Manager,Bachelor's,Single,Atlanta,Georgia,United States,43.0,2024-01-08
+CUST-1143,Joshua Perez,26,Male,22200.0,Nurse Aide,Associate Degree,Married,Dallas,Texas,United States,72.0,2023-12-10
+CUST-1144,George Perez,53,Male,68700.0,Accountant,Bachelor's,Married,Seattle,Washington,United States,37.0,2023-05-21
+CUST-1145,Jessica Gonzalez,18,Female,21400.0,Construction Worker,High School,Single,Phoenix,Arizona,United States,98.0,2023-08-11
+CUST-1146,Mary Miller,33,Female,92500.0,Executive Director,PhD,Single,Boston,Massachusetts,United States,77.0,2025-05-09
+CUST-1147,Timothy Jones,35,Male,63500.0,Teacher,Bachelor's,Single,Houston,Texas,United States,62.0,2023-12-30
+CUST-1148,Ashley Lewis,22,Female,30100.0,Teacher,Bachelor's,Single,Nashville,Tennessee,United States,94.0,2023-03-21
+CUST-1149,Laura Sanchez,37,Female,51900.0,Teacher,Bachelor's,Married,Boston,Massachusetts,United States,14.0,2023-08-29
+CUST-1150,Jennifer Thomas,27,Female,45700.0,HR Specialist,Bachelor's,Married,Phoenix,Arizona,United States,64.0,2023-01-03
+CUST-1151,Jeffrey Harris,44,Male,94700.0,HR Specialist,Bachelor's,Married,Indianapolis,Indiana,United States,50.0,2025-12-05
+CUST-1152,Anthony Lopez,47,Male,62100.0,Sales Manager,Bachelor's,Divorced,Los Angeles,California,United States,23.0,2025-12-21
+CUST-1153,Anthony Davis,49,Male,127300.0,Management Consultant,Master's,Married,San Francisco,California,United States,50.0,2024-12-18
+CUST-1154,Andrew Sanchez,36,Male,31100.0,Customer Service,High School,Married,Atlanta,Georgia,United States,61.0,2023-07-20
+CUST-1155,Sandra Jones,54,Female,87900.0,Product Manager,Master's,Married,Denver,Colorado,United States,58.0,2024-04-21
+CUST-1156,Cynthia Ramirez,31,Female,32400.0,Retail Associate,High School,Married,San Jose,California,United States,25.0,2025-04-16
+CUST-1157,Thomas Miller,52,Male,69500.0,Software Engineer,Bachelor's,Married,New York,New York,United States,85.0,2025-12-06
+CUST-1158,Michael Taylor,30,Male,30400.0,Retail Associate,High School,Married,San Francisco,California,United States,36.0,2024-02-25
+CUST-1159,Dorothy Sanchez,22,Female,30700.0,Accountant,Bachelor's,Single,Indianapolis,Indiana,United States,55.0,2025-01-11
+CUST-1160,Linda Jones,40,Female,144800.0,Medical Specialist,PhD,Divorced,Atlanta,Georgia,United States,79.0,2024-06-03
+CUST-1161,Sarah Ramirez,32,Female,59200.0,Teacher,Bachelor's,Married,Indianapolis,Indiana,United States,82.0,2025-01-18
+CUST-1162,Joshua Rodriguez,54,Male,86300.0,HR Specialist,Bachelor's,Married,San Francisco,California,United States,53.0,2024-02-22
+CUST-1163,Anthony Moore,49,Male,61000.0,Sales Manager,Bachelor's,Divorced,Miami,Florida,United States,52.0,2025-09-15
+CUST-1164,Barbara Lopez,36,Female,39400.0,Freelancer,High School,Single,Miami,Florida,United States,27.0,2025-09-17
+CUST-1165,Thomas Martinez,52,Male,62300.0,Nurse Aide,Associate Degree,Divorced,Jacksonville,Florida,United States,61.0,2025-03-26
+CUST-1166,Melissa Jones,61,Female,77000.0,Sales Manager,Bachelor's,Married,Houston,Texas,United States,45.0,2024-04-15
+CUST-1167,Margaret Sanchez,34,Female,39700.0,Customer Service,High School,Married,Philadelphia,Pennsylvania,United States,54.0,2023-07-25
+CUST-1168,Richard Taylor,38,Male,153500.0,Medical Specialist,PhD,Married,Austin,Texas,United States,74.0,2023-04-17
+CUST-1169,David Gonzalez,43,Male,66700.0,HR Specialist,Bachelor's,Married,New York,New York,United States,34.0,2023-07-06
+CUST-1170,Timothy Jones,31,Male,39100.0,Graphic Designer,Associate Degree,Single,Nashville,Tennessee,United States,72.0,2025-06-10
+CUST-1171,Robert Williams,37,Male,74700.0,Accountant,Bachelor's,Married,San Diego,California,United States,58.0,2025-01-29
+CUST-1172,Robert Martin,64,Male,58900.0,Software Engineer,Bachelor's,Widowed,San Francisco,California,United States,42.0,2025-03-31
+CUST-1173,Michelle Lee,69,Female,76400.0,School Principal,Master's,Married,San Jose,California,United States,35.0,2023-04-28
+CUST-1174,Deborah Clark,40,Female,27500.0,Food Service worker,High School,Single,Denver,Colorado,United States,37.0,2025-06-18
+CUST-1175,James Miller,22,Male,45400.0,Sales Manager,Bachelor's,Single,Boston,Massachusetts,United States,63.0,2024-08-08
+CUST-1176,Susan Johnson,43,Female,44100.0,Nurse Aide,Associate Degree,Single,Boston,Massachusetts,United States,26.0,2025-11-22
+CUST-1177,Brian Davis,51,Male,116400.0,School Principal,Master's,Married,Philadelphia,Pennsylvania,United States,79.0,2023-03-15
+CUST-1178,Daniel Davis,39,Male,75300.0,HR Specialist,Bachelor's,Married,New York,New York,United States,45.0,2023-11-19
+CUST-1179,Robert Rodriguez,49,Male,51500.0,Graphic Designer,Associate Degree,Divorced,Jacksonville,Florida,United States,67.0,2025-03-20
+CUST-1180,Betty Jackson,38,Female,77000.0,Marketing Manager,Bachelor's,Married,Boston,Massachusetts,United States,67.0,2023-02-01
+CUST-1181,Melissa Thompson,48,Female,137200.0,Professor,PhD,Married,Chicago,Illinois,United States,77.0,2024-08-05
+CUST-1182,George Clark,32,Male,95100.0,School Principal,Master's,Single,Atlanta,Georgia,United States,68.0,2024-12-13
+CUST-1183,Daniel Clark,48,Male,118000.0,Product Manager,Master's,Divorced,San Diego,California,United States,44.0,2024-02-03
+CUST-1184,Mark Robinson,22,Male,46800.0,Financial Analyst,Bachelor's,Divorced,Atlanta,Georgia,United States,56.0,2023-01-10
+CUST-1185,Sarah Garcia,56,Female,91600.0,Financial Analyst,Bachelor's,Married,Boston,Massachusetts,United States,56.0,2023-08-07
+CUST-1186,Paul Williams,34,Male,82900.0,Teacher,Bachelor's,Single,San Jose,California,United States,28.0,2024-11-27
+CUST-1187,Michael Sanchez,44,Male,131300.0,School Principal,Master's,Married,Dallas,Texas,United States,66.0,2024-05-27
+CUST-1188,Brian Anderson,36,Male,71800.0,Financial Analyst,Bachelor's,Divorced,Atlanta,Georgia,United States,38.0,2025-09-17
+CUST-1189,Deborah Davis,32,Female,25000.0,Driver,High School,Divorced,Seattle,Washington,United States,49.0,2025-08-01
+CUST-1190,Laura Jackson,18,Female,17900.0,Retail Associate,High School,Single,Denver,Colorado,United States,83.0,2023-08-27
+CUST-1191,Thomas Williams,44,Male,88100.0,Financial Analyst,Bachelor's,Married,San Diego,California,United States,41.0,2024-04-15
+CUST-1192,Ronald Hernandez,35,Male,77700.0,Financial Analyst,Bachelor's,Single,Jacksonville,Florida,United States,36.0,2025-11-23
+CUST-1193,Paul Smith,40,Male,76600.0,Research Analyst,Master's,Married,Dallas,Texas,United States,54.0,2024-05-23
+CUST-1194,Charles Williams,52,Male,75000.0,Financial Analyst,Bachelor's,Married,Austin,Texas,United States,74.0,2023-06-05
+CUST-1195,Paul Robinson,60,Male,63100.0,Marketing Manager,Bachelor's,Married,Denver,Colorado,United States,52.0,2024-10-04
+CUST-1196,Daniel Miller,40,Male,38100.0,Freelancer,High School,Divorced,Dallas,Texas,United States,51.0,2024-01-10
+CUST-1197,George Perez,29,Male,32000.0,Food Service worker,High School,Single,Denver,Colorado,United States,88.0,2024-02-13
+CUST-1198,Joseph White,22,Male,44500.0,Marketing Manager,Bachelor's,Single,Dallas,Texas,United States,73.0,2024-02-28
+CUST-1199,Jessica Miller,22,Female,15800.0,Food Service worker,High School,Single,Nashville,Tennessee,United States,64.0,2024-12-30
+CUST-1200,Charles Harris,46,Non-binary,59200.0,Software Engineer,Bachelor's,Married,Houston,Texas,United States,58.0,2023-06-10
+CUST-1188,Brian Anderson,36,Male,71800.0,Financial Analyst,Bachelor's,Divorced,Atlanta,Georgia,United States,38.0,2025-09-17
+CUST-0158,Paul Wilson,35,Male,79400.0,HR Specialist,Bachelor's,Married,Jacksonville,Florida,United States,45.0,2023-05-22
+CUST-0483,Nancy Johnson,29,Female,36300.0,Graphic Designer,Associate Degree,Single,Los Angeles,California,United States,77.0,2024-02-03
+CUST-0302,Lisa Martin,23,Female,30900.0,Administrative Assistant,Associate Degree,Single,Chicago,Illinois,United States,82.0,2023-09-16
+CUST-0383,Deborah White,48,Female,133200.0,Management Consultant,Master's,Married,San Diego,California,United States,22.0,2025-12-29
+CUST-0111,Anthony Perez,38,Male,51700.0,Graphic Designer,Associate Degree,Married,Philadelphia,Pennsylvania,United States,45.0,2024-09-08
+CUST-0405,Charles Wilson,31,Male,55500.0,Software Engineer,Bachelor's,Married,Nashville,Tennessee,United States,49.0,2024-12-23
+CUST-0843,David Thompson,24,Male,48500.0,School Principal,Master's,Single,Nashville,Tennessee,United States,77.0,2024-12-31
+CUST-0690,Karen Brown,22,Female,29800.0,Marketing Manager,Bachelor's,Single,Jacksonville,Florida,United States,77.0,2023-10-17
+CUST-0627,Melissa Lopez,47,Female,80200.0,Software Engineer,Bachelor's,Married,Houston,Texas,United States,51.0,2025-06-14
+CUST-0174,Melissa Moore,46,Female,99200.0,Accountant,Bachelor's,Married,Jacksonville,Florida,United States,79.0,2025-07-18
+CUST-0490,Kimberly Anderson,46,Female,113400.0,Data Scientist,Master's,Married,Nashville,Tennessee,United States,76.0,2025-11-21
+CUST-0020,Ronald Hernandez,36,Male,78200.0,Financial Analyst,Bachelor's,Married,Dallas,Texas,United States,58.0,2023-05-16
+CUST-0924,Karen Perez,18,Female,17100.0,Retail Associate,High School,Single,Denver,Colorado,United States,97.0,2023-05-11
+CUST-0346,Steven Lee,30,Male,48300.0,Software Engineer,Bachelor's,Single,Boston,Massachusetts,United States,51.0,2025-11-10
